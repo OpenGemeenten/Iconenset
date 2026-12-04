@@ -54,7 +54,7 @@ impliceren.
 - [Gemeente Barneveld](https://www.barneveld.nl/)
 - [Gemeente Wijk bij Duurstede](https://www.wijkbijduurstede.nl/)
 - [Gemiva-SVG Groep](https://www.gemiva-svg.nl/)
-- [TYPO3gem](https://www.typo3gem.nl/)
+- TYPO3gem
 - [Gemeente Katwijk](https://www.katwijk.nl/)
 - [Gemeente Bergen NH](https://www.bergen-nh.nl/)
 - [Gemeente Uitgeest](https://www.uitgeest.nl/)
