@@ -404,6 +404,9 @@
             <trans-unit id="Nieuwsbrief">
                 <source>Newsletter</source>
             </trans-unit>
+            <trans-unit id="NieuwsbriefDigitaal">
+                <source>Digital newsletter</source>
+            </trans-unit>
             <trans-unit id="Omgeving">
                 <source>Environment</source>
             </trans-unit>
@@ -751,9 +754,6 @@
             </trans-unit>
             <trans-unit id="Zwemmen">
                 <source>Swimming</source>
-            </trans-unit>
-            <trans-unit id="identifier">
-                <source>source</source>
             </trans-unit>
         </body>
     </file>

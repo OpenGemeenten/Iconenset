@@ -106,6 +106,14 @@
         <source>Taxes</source>
         <target state="translated">Impuestonan</target>
       </trans-unit>
+      <trans-unit id="BelOns">
+        <source>Call us</source>
+        <target state="needs-review-translation">Yama nos</target>
+      </trans-unit>
+      <trans-unit id="Bericht">
+        <source>Message</source>
+        <target state="needs-review-translation">Mensahe</target>
+      </trans-unit>
       <trans-unit id="BetaaldatumsUitkering">
         <source>Welfare Payment Dates</source>
         <target state="translated">Fechanan di pago di benefisio</target>
@@ -125,6 +133,10 @@
       <trans-unit id="Bijstandsuitkering">
         <source>Social assistance benefit</source>
         <target state="translated">Benefisio di asistensia sosial</target>
+      </trans-unit>
+      <trans-unit id="BijzondereBijstand">
+        <source>Special social assistance</source>
+        <target state="needs-review-translation">Asistensia sosial spesial</target>
       </trans-unit>
       <trans-unit id="BladerenOpruimen">
         <source>Leaf collection</source>
@@ -178,9 +190,17 @@
         <source>Culture</source>
         <target state="translated">Cultura</target>
       </trans-unit>
+      <trans-unit id="DenkVooruit">
+        <source>Think ahead</source>
+        <target state="needs-review-translation">Pensa adelantá</target>
+      </trans-unit>
       <trans-unit id="Documenten">
         <source>Documents</source>
         <target state="translated">Documentos</target>
+      </trans-unit>
+      <trans-unit id="Dossier">
+        <source>File</source>
+        <target state="needs-review-translation">Dossier</target>
       </trans-unit>
       <trans-unit id="Duurzaamheid">
         <source>Sustainability</source>
@@ -234,6 +254,10 @@
         <source>Bicycle</source>
         <target state="translated">Baiskel</target>
       </trans-unit>
+      <trans-unit id="Formulier">
+        <source>Form</source>
+        <target state="needs-review-translation">Formulario</target>
+      </trans-unit>
       <trans-unit id="Geboorte">
         <source>Birth</source>
         <target state="translated">Nashementu</target>
@@ -281,6 +305,10 @@
       <trans-unit id="Gezicht">
         <source>Face</source>
         <target state="translated">Kara</target>
+      </trans-unit>
+      <trans-unit id="Gezondheid">
+        <source>Health</source>
+        <target state="needs-review-translation">Salú</target>
       </trans-unit>
       <trans-unit id="Gladheid">
         <source>Icing</source>
@@ -370,6 +398,10 @@
         <source>Participation</source>
         <target state="translated">Partisipashon</target>
       </trans-unit>
+      <trans-unit id="Intimidatie">
+        <source>Intimidation</source>
+        <target state="needs-review-translation">Intimidashon</target>
+      </trans-unit>
       <trans-unit id="Isolatie">
         <source>Insulation</source>
         <target state="translated">Isolashon</target>
@@ -417,6 +449,10 @@
       <trans-unit id="LetOp">
         <source>Attention</source>
         <target state="translated">Atenshon</target>
+      </trans-unit>
+      <trans-unit id="Levensloop">
+        <source>Life course</source>
+        <target state="needs-review-translation">Kurso di bida</target>
       </trans-unit>
       <trans-unit id="Liefdadigheid">
         <source>Charity</source>
@@ -501,6 +537,10 @@
       <trans-unit id="Nieuwsbrief">
         <source>Newsletter</source>
         <target state="translated">Boletín informativo</target>
+      </trans-unit>
+      <trans-unit id="NieuwsbriefDigitaal">
+        <source>Digital newsletter</source>
+        <target state="needs-review-translation">Boletin digital</target>
       </trans-unit>
       <trans-unit id="Omgeving">
         <source>Environment</source>
@@ -638,9 +678,21 @@
         <source>International passport</source>
         <target state="translated">Pasaport internashonal</target>
       </trans-unit>
+      <trans-unit id="Plattegrond">
+        <source>Ground plan</source>
+        <target state="needs-review-translation">Mapa</target>
+      </trans-unit>
+      <trans-unit id="Polarisatie">
+        <source>Polarization</source>
+        <target state="needs-review-translation">Polarisashon</target>
+      </trans-unit>
       <trans-unit id="Politiek">
         <source>Politics</source>
         <target state="translated">Polítika</target>
+      </trans-unit>
+      <trans-unit id="Portemonnee">
+        <source>Wallet</source>
+        <target state="needs-review-translation">Kartera</target>
       </trans-unit>
       <trans-unit id="Presentatie">
         <source>Presentation</source>
@@ -666,9 +718,17 @@
         <source>Recreation</source>
         <target state="translated">Recreashon</target>
       </trans-unit>
+      <trans-unit id="Recycle">
+        <source>Recycle</source>
+        <target state="needs-review-translation">Resiklahe</target>
+      </trans-unit>
       <trans-unit id="RegelingLaagInkomen">
         <source>Low Income Scheme</source>
         <target state="translated">Esquema de bajo ingreso</target>
+      </trans-unit>
+      <trans-unit id="Rekenhulp">
+        <source>Calculation aid</source>
+        <target state="needs-review-translation">Yudansa pa kalkulá</target>
       </trans-unit>
       <trans-unit id="Rijbewijs">
         <source>Driver's License</source>
@@ -697,6 +757,10 @@
       <trans-unit id="Schoolkostenregeling">
         <source>School Fees Scheme</source>
         <target state="translated">Esquema de costos escolares</target>
+      </trans-unit>
+      <trans-unit id="Schuldhulpverlening">
+        <source>Debt assistance</source>
+        <target state="needs-review-translation">Yudansa ku debe</target>
       </trans-unit>
       <trans-unit id="Sinterklaas">
         <source>Saint Nicholas</source>
@@ -765,6 +829,10 @@
       <trans-unit id="Tuinbouw">
         <source>Horticulture</source>
         <target state="translated">Hortikultura</target>
+      </trans-unit>
+      <trans-unit id="Uitbuiting">
+        <source>Exploitation</source>
+        <target state="needs-review-translation">Eksplotashon</target>
       </trans-unit>
       <trans-unit id="Uittreksel">
         <source>Extract</source>
@@ -846,6 +914,10 @@
         <source>Nutrition</source>
         <target state="translated">Nutrisión</target>
       </trans-unit>
+      <trans-unit id="Vragen">
+        <source>Questions</source>
+        <target state="needs-review-translation">Preguntanan</target>
+      </trans-unit>
       <trans-unit id="Vrijwilligerswerk">
         <source>Volunteering</source>
         <target state="translated">Traba voluntario</target>
@@ -857,6 +929,14 @@
       <trans-unit id="Wandelen">
         <source>Walking</source>
         <target state="translated">Pasear</target>
+      </trans-unit>
+      <trans-unit id="Weerbaarheid">
+        <source>Resilience</source>
+        <target state="needs-review-translation">Resiliensia</target>
+      </trans-unit>
+      <trans-unit id="WeerbaarheidDigitaal">
+        <source>Digital resilience</source>
+        <target state="needs-review-translation">Resiliensia digital</target>
       </trans-unit>
       <trans-unit id="Welzijnswerk">
         <source>Welfare work</source>
@@ -914,6 +994,10 @@
         <source>Search</source>
         <target state="translated">Buscar</target>
       </trans-unit>
+      <trans-unit id="Zorgverzekering">
+        <source>Health insurance</source>
+        <target state="needs-review-translation">Seguro di salú</target>
+      </trans-unit>
       <trans-unit id="Zwemabonnement">
         <source>Swimming subscription</source>
         <target state="translated">Suscripción de natación</target>
@@ -921,10 +1005,6 @@
       <trans-unit id="Zwemmen">
         <source>Swimming</source>
         <target state="translated">Natación</target>
-      </trans-unit>
-      <trans-unit id="identifier">
-        <source>source</source>
-        <target state="translated">fuente</target>
       </trans-unit>
     </body>
   </file>
