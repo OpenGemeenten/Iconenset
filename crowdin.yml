@@ -3,3 +3,5 @@ bundles:
 files:
   - source: /Translations/Icons.xlf
     translation: /Translations/%two_letters_code%.Icons.xlf
+  - source: /Translations/Descriptions.xlf
+    translation: /Translations/%two_letters_code%.Descriptions.xlf
