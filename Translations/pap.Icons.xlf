@@ -6,1005 +6,2009 @@
         <source>Log in</source>
         <target state="translated">Log in</target>
       </trans-unit>
+      <trans-unit id="Aanmelden.description">
+        <source>Person waving with a plus sign, for signing up or registering for something.</source>
+        <target state="needs-review-translation">Persona ta zwaai ku man, ku un señal di plus, pa inskribi òf registrá pa algu.</target>
+      </trans-unit>
       <trans-unit id="Actueel">
         <source>Current</source>
         <target state="translated">Actual</target>
+      </trans-unit>
+      <trans-unit id="Actueel.description">
+        <source>Folded newspaper, for news, current affairs and the latest updates.</source>
+        <target state="needs-review-translation">Korant dobla, pa notisia, aktualidat i e último notisianan.</target>
       </trans-unit>
       <trans-unit id="Afval">
         <source>Waste</source>
         <target state="translated">Basura</target>
       </trans-unit>
+      <trans-unit id="Afval.description">
+        <source>Wheeled waste bin, for waste, rubbish and waste collection in general.</source>
+        <target state="needs-review-translation">Kontainer di sushi ku rueda, pa sushi, basura i kolekshon di sushi en general.</target>
+      </trans-unit>
       <trans-unit id="AfvalbakAfvalzak">
         <source>Waste bin trash bag</source>
         <target state="translated">Basura bin basura</target>
+      </trans-unit>
+      <trans-unit id="AfvalbakAfvalzak.description">
+        <source>Wheeled waste bin with a rubbish bag, for residual waste and household waste bags.</source>
+        <target state="needs-review-translation">Kontainer di sushi ku rueda ku un saku di sushi, pa restu di sushi i saku di sushi di kas.</target>
       </trans-unit>
       <trans-unit id="AfvalbakPMD">
         <source>Plastic and packaging waste bin</source>
         <target state="translated">Basura bin plástico</target>
       </trans-unit>
+      <trans-unit id="AfvalbakPMD.description">
+        <source>Wheeled bin with bottle and carton, for plastic, metal and drinks cartons (PMD).</source>
+        <target state="needs-review-translation">Kontainer ku rueda ku un bòter i un pak, pa plèstik, metal i pak di bebida (PMD).</target>
+      </trans-unit>
       <trans-unit id="Afvalcontainer">
         <source>Waste container</source>
         <target state="translated">Contenedor de basura</target>
+      </trans-unit>
+      <trans-unit id="Afvalcontainer.description">
+        <source>Underground waste container with drop-in column, for communal waste containers in the neighbourhood.</source>
+        <target state="needs-review-translation">Kontainer di sushi bou di tera ku un pilar pa tira sushi aden, pa kontainernan di sushi di bario.</target>
       </trans-unit>
       <trans-unit id="AfvalcontainerAfvalzak">
         <source>Waste container trash bag</source>
         <target state="translated">Contenedor de basura basura</target>
       </trans-unit>
+      <trans-unit id="AfvalcontainerAfvalzak.description">
+        <source>Underground waste container with a rubbish bag, for dropping off household waste bags.</source>
+        <target state="needs-review-translation">Kontainer di sushi bou di tera ku un saku di sushi, pa tira saku di sushi di kas.</target>
+      </trans-unit>
       <trans-unit id="Afvalcontainerpas">
         <source>Waste container pass card</source>
         <target state="translated">Tarjeta de acceso al contenedor de basura</target>
+      </trans-unit>
+      <trans-unit id="Afvalcontainerpas.description">
+        <source>Underground waste container with an access card, for the waste card or pass that opens containers.</source>
+        <target state="needs-review-translation">Kontainer di sushi bou di tera ku un karchi di akseso, pa e karchi òf pas di sushi ku ta habri e kontainernan.</target>
       </trans-unit>
       <trans-unit id="AfvalGFT">
         <source>Organic waste</source>
         <target state="translated">Basura orgánica</target>
       </trans-unit>
+      <trans-unit id="AfvalGFT.description">
+        <source>Wheeled bin with a leaf, for vegetable, fruit and garden waste (VFG) and compost.</source>
+        <target state="needs-review-translation">Kontainer ku rueda ku un blachi, pa sushi di berdura, fruta i kurá (GFT) i kompòst.</target>
+      </trans-unit>
       <trans-unit id="AfvalGlascontainer">
         <source>Glass container</source>
         <target state="translated">Contenedor de vidrio</target>
+      </trans-unit>
+      <trans-unit id="AfvalGlascontainer.description">
+        <source>Bottle next to a container, for glass recycling and bottle banks.</source>
+        <target state="needs-review-translation">Bòter banda di un kontainer, pa resiklahe di glas i e kontainer di glas.</target>
       </trans-unit>
       <trans-unit id="AfvalGroenbak">
         <source>Green bin</source>
         <target state="translated">Basura verde</target>
       </trans-unit>
+      <trans-unit id="AfvalGroenbak.description">
+        <source>Wheeled bin with an apple core, for the green bin and food and garden waste.</source>
+        <target state="needs-review-translation">Kontainer ku rueda ku un restu di apel, pa e kontainer bèrdè i restu di kuminda i sushi di kurá.</target>
+      </trans-unit>
       <trans-unit id="Afvalkalender">
         <source>Waste Calendar</source>
         <target state="translated">Calendario de basura</target>
+      </trans-unit>
+      <trans-unit id="Afvalkalender.description">
+        <source>Calendar with a waste bin, for waste collection days and the collection schedule.</source>
+        <target state="needs-review-translation">Kalènder ku un kontainer di sushi, pa e dianan ku nan ta piki sushi i e skema di kolekshon.</target>
       </trans-unit>
       <trans-unit id="AfvalOphalen">
         <source>Waste collection</source>
         <target state="translated">Recolección de basura</target>
       </trans-unit>
+      <trans-unit id="AfvalOphalen.description">
+        <source>Refuse truck, for waste collection and pickup.</source>
+        <target state="needs-review-translation">Trùk di sushi, pa kolekshon i piki sushi.</target>
+      </trans-unit>
       <trans-unit id="AfvalPMD">
         <source>Plastic and packaging waste</source>
         <target state="translated">Basura plástica</target>
+      </trans-unit>
+      <trans-unit id="AfvalPMD.description">
+        <source>Bottle, can and carton, for plastic, metal and drinks cartons (PMD) waste.</source>
+        <target state="needs-review-translation">Bòter, bliki i pak, pa sushi di plèstik, metal i pak di bebida (PMD).</target>
       </trans-unit>
       <trans-unit id="AfvalScheiden">
         <source>Waste separation</source>
         <target state="translated">Separación de basura</target>
       </trans-unit>
+      <trans-unit id="AfvalScheiden.description">
+        <source>Person sorting waste into several bins, for waste separation and recycling.</source>
+        <target state="needs-review-translation">Persona ta separá sushi den vários kontainer, pa separá sushi i resiklahe.</target>
+      </trans-unit>
       <trans-unit id="Afvalzak">
         <source>Garbage Bag</source>
         <target state="translated">Bolsa de basura</target>
+      </trans-unit>
+      <trans-unit id="Afvalzak.description">
+        <source>Tied rubbish bag, for household waste bags and residual waste.</source>
+        <target state="needs-review-translation">Saku di sushi mará, pa saku di sushi di kas i restu di sushi.</target>
       </trans-unit>
       <trans-unit id="Agenda">
         <source>Calendar</source>
         <target state="translated">Calendario</target>
       </trans-unit>
+      <trans-unit id="Agenda.description">
+        <source>Calendar page with a checkmark, for agendas, appointments and planned dates.</source>
+        <target state="needs-review-translation">Fòia di kalènder ku un marka di chèk, pa agenda, sita i fechanan planiá.</target>
+      </trans-unit>
       <trans-unit id="Airborne">
         <source>Airborne</source>
         <target state="translated">Aéreo</target>
+      </trans-unit>
+      <trans-unit id="Airborne.description">
+        <source>Parachute, for the Airborne commemoration and parachuting events.</source>
+        <target state="needs-review-translation">Parashut, pa e konmemorashon di Airborne i eventonan di parashut.</target>
       </trans-unit>
       <trans-unit id="Armoede">
         <source>Poverty</source>
         <target state="translated">Pobreza</target>
       </trans-unit>
+      <trans-unit id="Armoede.description">
+        <source>Euro sign with an apple and a milk carton, for poverty, basic needs and food support.</source>
+        <target state="needs-review-translation">Señal di euro ku un apel i un pak di lechi, pa pobresa, nesesidatnan básiko i yudansa ku kuminda.</target>
+      </trans-unit>
       <trans-unit id="AsbestVerwijderen">
         <source>Asbestos Removal</source>
         <target state="translated">Remoción de asbesto</target>
+      </trans-unit>
+      <trans-unit id="AsbestVerwijderen.description">
+        <source>Warning triangle with a skull, for asbestos removal and hazardous materials.</source>
+        <target state="needs-review-translation">Triangel di atvertensia ku un kalabera, pa saka asbèst i material peligroso.</target>
       </trans-unit>
       <trans-unit id="Attentie">
         <source>Attention</source>
         <target state="translated">Atención</target>
       </trans-unit>
+      <trans-unit id="Attentie.description">
+        <source>Megaphone, for announcements, attention and calls to action.</source>
+        <target state="needs-review-translation">Megafòn, pa anunsio, atenshon i yamada pa akshon.</target>
+      </trans-unit>
       <trans-unit id="Auto">
         <source>Car</source>
         <target state="translated">Auto</target>
+      </trans-unit>
+      <trans-unit id="Auto.description">
+        <source>Car seen from the front, for cars, driving and road traffic.</source>
+        <target state="needs-review-translation">Outo mirá for di dilanti, pa outo, maneha i tráfiko riba kaminda.</target>
       </trans-unit>
       <trans-unit id="Bedrijventerrein">
         <source>Business Park</source>
         <target state="translated">Parque industrial</target>
       </trans-unit>
+      <trans-unit id="Bedrijventerrein.description">
+        <source>Delivery van in front of buildings, for business parks and industrial areas.</source>
+        <target state="needs-review-translation">Bùs di entrega dilanti di edifisionan, pa tereno di kompania i área industrial.</target>
+      </trans-unit>
       <trans-unit id="Begraafplaats">
         <source>Cemetery</source>
         <target state="translated">Sementerio</target>
+      </trans-unit>
+      <trans-unit id="Begraafplaats.description">
+        <source>Gravestone with a tree on a hill, for cemeteries, graves and burial.</source>
+        <target state="needs-review-translation">Piedra di graf ku un palu riba un seru, pa santana, graf i dera.</target>
       </trans-unit>
       <trans-unit id="Begroting">
         <source>Budget</source>
         <target state="translated">Presupuesto</target>
       </trans-unit>
+      <trans-unit id="Begroting.description">
+        <source>Document with a euro sign, for the municipal budget and finances.</source>
+        <target state="needs-review-translation">Dokumento ku un señal di euro, pa e presupuesto i finansanan di munisipio.</target>
+      </trans-unit>
       <trans-unit id="Belastingen">
         <source>Taxes</source>
         <target state="translated">Impuestonan</target>
+      </trans-unit>
+      <trans-unit id="Belastingen.description">
+        <source>Tax assessment letter with a euro sign, for municipal taxes and charges.</source>
+        <target state="needs-review-translation">Karta di belasting ku un señal di euro, pa belasting i kontribushonnan di munisipio.</target>
       </trans-unit>
       <trans-unit id="BelOns">
         <source>Call us</source>
         <target state="needs-review-translation">Yama nos</target>
       </trans-unit>
+      <trans-unit id="BelOns.description">
+        <source>Mobile phone with a speech bubble, for calling us and telephone contact.</source>
+        <target state="needs-review-translation">Telefòn selular ku un balòn di papia, pa yama nos i kontakto pa telefòn.</target>
+      </trans-unit>
       <trans-unit id="Bericht">
         <source>Message</source>
         <target state="needs-review-translation">Mensahe</target>
+      </trans-unit>
+      <trans-unit id="Bericht.description">
+        <source>Closed envelope, for messages, mail and correspondence.</source>
+        <target state="needs-review-translation">Envelòp será, pa mensahe, korespondensia i karta.</target>
       </trans-unit>
       <trans-unit id="BetaaldatumsUitkering">
         <source>Welfare Payment Dates</source>
         <target state="translated">Fechanan di pago di benefisio</target>
       </trans-unit>
+      <trans-unit id="BetaaldatumsUitkering.description">
+        <source>Calendar with checkmark and euro sign, for benefit payment dates.</source>
+        <target state="needs-review-translation">Kalènder ku marka di chèk i señal di euro, pa e fechanan di pago di benefisio.</target>
+      </trans-unit>
       <trans-unit id="Bevolking">
         <source>Population</source>
         <target state="translated">Poblashon</target>
+      </trans-unit>
+      <trans-unit id="Bevolking.description">
+        <source>Group of adults and a child, for population, residents and demographics.</source>
+        <target state="needs-review-translation">Grupo di adulto i un yu, pa poblashon, habitantenan i demografia.</target>
       </trans-unit>
       <trans-unit id="Bevrijding">
         <source>Liberation</source>
         <target state="translated">Liberashon</target>
       </trans-unit>
+      <trans-unit id="Bevrijding.description">
+        <source>Dove with an olive branch, for Liberation Day, peace and freedom.</source>
+        <target state="needs-review-translation">Palomba ku un rama di oleiba, pa Dia di Liberashon, pas i libertat.</target>
+      </trans-unit>
       <trans-unit id="BezwaarEnBeroep">
         <source>Objection and Appeal</source>
         <target state="translated">Objekshon i Apelashon</target>
+      </trans-unit>
+      <trans-unit id="BezwaarEnBeroep.description">
+        <source>Judge's gavel, for objection and appeal procedures against decisions.</source>
+        <target state="needs-review-translation">Martiyo di hues, pa obheshon i apelashon kontra desishonnan.</target>
       </trans-unit>
       <trans-unit id="Bijstandsuitkering">
         <source>Social assistance benefit</source>
         <target state="translated">Benefisio di asistensia sosial</target>
       </trans-unit>
+      <trans-unit id="Bijstandsuitkering.description">
+        <source>Wallet with euro sign, person and plus sign, for social assistance benefit.</source>
+        <target state="needs-review-translation">Kartera ku señal di euro, persona i señal di plus, pa asistensia sosial (bijstand).</target>
+      </trans-unit>
       <trans-unit id="BijzondereBijstand">
         <source>Special social assistance</source>
         <target state="needs-review-translation">Asistensia sosial spesial</target>
+      </trans-unit>
+      <trans-unit id="BijzondereBijstand.description">
+        <source>Washing machine with a euro sign, for special assistance towards unexpected or extra costs.</source>
+        <target state="needs-review-translation">Mashin di laba ku un señal di euro, pa asistensia spesial (bijzondere bijstand) pa gastunan inesperá òf ekstra.</target>
       </trans-unit>
       <trans-unit id="BladerenOpruimen">
         <source>Leaf collection</source>
         <target state="translated">Kolekshon di oja</target>
       </trans-unit>
+      <trans-unit id="BladerenOpruimen.description">
+        <source>Leaf, for autumn leaf collection and clearing fallen leaves.</source>
+        <target state="needs-review-translation">Blachi, pa kolekshon di blachi den otoño i limpia blachinan ku a kai.</target>
+      </trans-unit>
       <trans-unit id="Bomen">
         <source>Trees</source>
         <target state="translated">Palunan</target>
+      </trans-unit>
+      <trans-unit id="Bomen.description">
+        <source>Two trees, for trees, greenery and tree maintenance.</source>
+        <target state="needs-review-translation">Dos palu, pa palu, bèrdè i mantenshon di palu.</target>
       </trans-unit>
       <trans-unit id="BouwenEnVerbouwen">
         <source>Construction and renovation</source>
         <target state="translated">Konstrukshon i renovashon</target>
       </trans-unit>
+      <trans-unit id="BouwenEnVerbouwen.description">
+        <source>Crossed hammer and wrench, for building, renovation and alterations.</source>
+        <target state="needs-review-translation">Martiyo i yabi krusá, pa traha, renobá i kambia kas.</target>
+      </trans-unit>
       <trans-unit id="Bouwprojecten">
         <source>Construction projects</source>
         <target state="translated">Proyektonan di konstrukshon</target>
+      </trans-unit>
+      <trans-unit id="Bouwprojecten.description">
+        <source>Construction crane lifting a block, for construction projects and new developments.</source>
+        <target state="needs-review-translation">Grua ku ta hisa un bloke, pa proyektonan di konstrukshon i desaroyonan nobo.</target>
       </trans-unit>
       <trans-unit id="Brandgevaar">
         <source>Fire hazard</source>
         <target state="translated">Peligro de fuego</target>
       </trans-unit>
+      <trans-unit id="Brandgevaar.description">
+        <source>Flame on a burner, for fire hazard and fire safety.</source>
+        <target state="needs-review-translation">Flama riba un brander, pa peliger di kandela i siguridat kontra kandela.</target>
+      </trans-unit>
       <trans-unit id="Brief">
         <source>Letter</source>
         <target state="translated">Carta</target>
+      </trans-unit>
+      <trans-unit id="Brief.description">
+        <source>Letter going into a letterbox, for letters and posted mail.</source>
+        <target state="needs-review-translation">Karta ku ta drenta un buzon, pa karta i korespondensia ku bo ta manda pa pòst.</target>
       </trans-unit>
       <trans-unit id="Buitengebied">
         <source>Rural area</source>
         <target state="translated">Área rural</target>
       </trans-unit>
+      <trans-unit id="Buitengebied.description">
+        <source>Tree and house along a winding road, for rural areas and the countryside.</source>
+        <target state="needs-review-translation">Palu i kas banda di un kaminda ku hopi bùig, pa área rural i kunuku.</target>
+      </trans-unit>
       <trans-unit id="Burgemeester">
         <source>Mayor</source>
         <target state="translated">Alcalde</target>
+      </trans-unit>
+      <trans-unit id="Burgemeester.description">
+        <source>Person wearing a chain of office, for the mayor.</source>
+        <target state="needs-review-translation">Persona ku un kadena di ofisio, pa e burgemeester.</target>
       </trans-unit>
       <trans-unit id="Chat">
         <source>Chat</source>
         <target state="translated">Chat</target>
       </trans-unit>
+      <trans-unit id="Chat.description">
+        <source>Two speech bubbles, for chat and online conversations.</source>
+        <target state="needs-review-translation">Dos balòn di papia, pa chat i kòmbersashon online.</target>
+      </trans-unit>
       <trans-unit id="Computer">
         <source>Computer</source>
         <target state="translated">Computadora</target>
+      </trans-unit>
+      <trans-unit id="Computer.description">
+        <source>Desktop monitor showing a list, for computers and digital services.</source>
+        <target state="needs-review-translation">Pantaya di kompiuter ku ta mustra un lista, pa kompiuter i servisio digital.</target>
       </trans-unit>
       <trans-unit id="Computerregeling">
         <source>Computer scheme</source>
         <target state="translated">Esquema de computadora</target>
       </trans-unit>
+      <trans-unit id="Computerregeling.description">
+        <source>Laptop with a mouse pointer, for schemes that provide a computer or laptop.</source>
+        <target state="needs-review-translation">Laptòp ku un flecha di mouse, pa areglonan ku ta duna un kompiuter òf laptòp.</target>
+      </trans-unit>
       <trans-unit id="ContactGemeente">
         <source>Contact municipality</source>
         <target state="translated">Contacto municipal</target>
+      </trans-unit>
+      <trans-unit id="ContactGemeente.description">
+        <source>Two people with speech bubbles, for contacting the municipality.</source>
+        <target state="needs-review-translation">Dos persona ku balòn di papia, pa tuma kontakto ku munisipio.</target>
       </trans-unit>
       <trans-unit id="Cultuur">
         <source>Culture</source>
         <target state="translated">Cultura</target>
       </trans-unit>
+      <trans-unit id="Cultuur.description">
+        <source>Comedy and tragedy masks, for culture, theatre and the arts.</source>
+        <target state="needs-review-translation">Máskara di komedia i tragedia, pa kultura, teatro i arte.</target>
+      </trans-unit>
       <trans-unit id="DenkVooruit">
         <source>Think ahead</source>
         <target state="needs-review-translation">Pensa adelantá</target>
+      </trans-unit>
+      <trans-unit id="DenkVooruit.description">
+        <source>Shield with a checkmark, for thinking ahead, prevention and being prepared.</source>
+        <target state="needs-review-translation">Eskudo ku un marka di chèk, pa pensa adelantá, prevenshon i ta prepará.</target>
       </trans-unit>
       <trans-unit id="Documenten">
         <source>Documents</source>
         <target state="translated">Documentos</target>
       </trans-unit>
+      <trans-unit id="Documenten.description">
+        <source>Stack of documents, for documents and paperwork.</source>
+        <target state="needs-review-translation">Stapel di dokumento, pa dokumento i papelnan.</target>
+      </trans-unit>
       <trans-unit id="Dossier">
         <source>File</source>
         <target state="needs-review-translation">Dossier</target>
+      </trans-unit>
+      <trans-unit id="Dossier.description">
+        <source>Folder, for case files and personal records.</source>
+        <target state="needs-review-translation">Map, pa dossier i datonan personal.</target>
       </trans-unit>
       <trans-unit id="Duurzaamheid">
         <source>Sustainability</source>
         <target state="translated">Sostenibilidad</target>
       </trans-unit>
+      <trans-unit id="Duurzaamheid.description">
+        <source>Hand holding a globe, for sustainability and care for the planet.</source>
+        <target state="needs-review-translation">Man ku ta tene mundu, pa sostenibilidat i kuido pa e planeta.</target>
+      </trans-unit>
       <trans-unit id="EconomieWerkInkomen">
         <source>Economy work income</source>
         <target state="translated">Ingresos de trabajo económico</target>
+      </trans-unit>
+      <trans-unit id="EconomieWerkInkomen.description">
+        <source>Business person with a briefcase and euro sign, for economy, work and income.</source>
+        <target state="needs-review-translation">Persona di negoshi ku un tas i señal di euro, pa ekonomia, trabou i entrada.</target>
       </trans-unit>
       <trans-unit id="Eenzaamheid">
         <source>Loneliness</source>
         <target state="translated">Soledad</target>
       </trans-unit>
+      <trans-unit id="Eenzaamheid.description">
+        <source>Two people with a coffee cup in a speech bubble, for loneliness and social contact.</source>
+        <target state="needs-review-translation">Dos persona ku un kòpi di kòfi den un balòn di papia, pa soledat i kontakto sosial.</target>
+      </trans-unit>
       <trans-unit id="Eikenprocessie">
         <source>Oak processionary</source>
         <target state="translated">Processionaria di roble</target>
+      </trans-unit>
+      <trans-unit id="Eikenprocessie.description">
+        <source>Hairy caterpillar with exclamation mark, for oak processionary caterpillar nuisance.</source>
+        <target state="needs-review-translation">Wòrm ku pelu ku un señal di eksklamashon, pa molestia di eikenprocessierups (wòrm ku pelu ku ta pika).</target>
       </trans-unit>
       <trans-unit id="ElektrischLaden">
         <source>Electric vehicle charging</source>
         <target state="translated">Carga de vehículo eléctrico</target>
       </trans-unit>
+      <trans-unit id="ElektrischLaden.description">
+        <source>Charging point with a plug, for charging electric vehicles.</source>
+        <target state="needs-review-translation">Punto di karga ku un stèker, pa karga outo elektriko.</target>
+      </trans-unit>
       <trans-unit id="ElektrischRijden">
         <source>Electric vehicle driving</source>
         <target state="translated">Maneho de vehículo eléctrico</target>
+      </trans-unit>
+      <trans-unit id="ElektrischRijden.description">
+        <source>Car with a lightning bolt, for electric driving.</source>
+        <target state="needs-review-translation">Outo ku un rayo, pa maneha elektriko.</target>
       </trans-unit>
       <trans-unit id="Energietransitie">
         <source>Energy transition</source>
         <target state="translated">Transishon di energia</target>
       </trans-unit>
+      <trans-unit id="Energietransitie.description">
+        <source>Lightning bolt inside circular arrows, for the energy transition.</source>
+        <target state="needs-review-translation">Rayo den flechanan rondó, pa e transishon di energia.</target>
+      </trans-unit>
       <trans-unit id="Enquete">
         <source>Survey</source>
         <target state="translated">Enkesta</target>
+      </trans-unit>
+      <trans-unit id="Enquete.description">
+        <source>Clipboard with a pencil, for surveys and questionnaires.</source>
+        <target state="needs-review-translation">Klipbòrt ku un lapis, pa enkuesta i lista di pregunta.</target>
       </trans-unit>
       <trans-unit id="Erfgoed">
         <source>Heritage</source>
         <target state="translated">Herensia</target>
       </trans-unit>
+      <trans-unit id="Erfgoed.description">
+        <source>Vase and castle tower, for cultural heritage and history.</source>
+        <target state="needs-review-translation">Floreru i toren di kastel, pa herensia kultural i historia.</target>
+      </trans-unit>
       <trans-unit id="Erfpacht">
         <source>Ground lease</source>
         <target state="translated">Arrendamentu di tera</target>
+      </trans-unit>
+      <trans-unit id="Erfpacht.description">
+        <source>Document with euro sign and a house, for ground lease.</source>
+        <target state="needs-review-translation">Dokumento ku señal di euro i un kas, pa erfpacht (hür di tereno pa un tempu largu).</target>
       </trans-unit>
       <trans-unit id="Evenementen">
         <source>Events</source>
         <target state="translated">Eventonan</target>
       </trans-unit>
+      <trans-unit id="Evenementen.description">
+        <source>Circus tent with a flag, for events and festivals.</source>
+        <target state="needs-review-translation">Tènt di sirko ku un bandera, pa evento i festival.</target>
+      </trans-unit>
       <trans-unit id="F1">
         <source>Formula One</source>
         <target state="translated">Formula Un</target>
+      </trans-unit>
+      <trans-unit id="F1.description">
+        <source>Racing car with chequered flags, for the Formula 1 race and motorsport events.</source>
+        <target state="needs-review-translation">Outo di kareda ku bandera di kuadro, pa e kareda di Formula 1 i eventonan di deporte di motor.</target>
       </trans-unit>
       <trans-unit id="Fiets">
         <source>Bicycle</source>
         <target state="translated">Baiskel</target>
       </trans-unit>
+      <trans-unit id="Fiets.description">
+        <source>Bicycle, for cycling and bicycles.</source>
+        <target state="needs-review-translation">Baiskel, pa kore baiskel i baiskelnan.</target>
+      </trans-unit>
       <trans-unit id="Formulier">
         <source>Form</source>
         <target state="needs-review-translation">Formulario</target>
+      </trans-unit>
+      <trans-unit id="Formulier.description">
+        <source>Form with a pencil, for filling in and submitting forms.</source>
+        <target state="needs-review-translation">Formulario ku un lapis, pa yena i manda formulario.</target>
       </trans-unit>
       <trans-unit id="Geboorte">
         <source>Birth</source>
         <target state="translated">Nashementu</target>
       </trans-unit>
+      <trans-unit id="Geboorte.description">
+        <source>Baby face, for births and registering a birth.</source>
+        <target state="needs-review-translation">Kara di bebi, pa nasementu i registrá un nasementu.</target>
+      </trans-unit>
       <trans-unit id="Gebruiker">
         <source>User</source>
         <target state="translated">Usuário</target>
+      </trans-unit>
+      <trans-unit id="Gebruiker.description">
+        <source>Person outline, for user, account and profile.</source>
+        <target state="needs-review-translation">Kontorno di un persona, pa usuario, kuenta i perfil.</target>
       </trans-unit>
       <trans-unit id="GebruikerCentraal">
         <source>User-centered</source>
         <target state="translated">Sentrado riba e usuário</target>
       </trans-unit>
+      <trans-unit id="GebruikerCentraal.description">
+        <source>Person pointing to themselves, for user-centred work and putting people first.</source>
+        <target state="needs-review-translation">Persona ku ta mustra riba su mes, pa traha sentrá riba e usuario i pone hende na promé lugá.</target>
+      </trans-unit>
       <trans-unit id="GebruikerIngelogd">
         <source>User logged in</source>
         <target state="translated">Usuário registrá</target>
+      </trans-unit>
+      <trans-unit id="GebruikerIngelogd.description">
+        <source>Open padlock with a person, for being logged in and personal pages.</source>
+        <target state="needs-review-translation">Kandado habrí ku un persona, pa ta drenta (log in) i pa páginanan personal.</target>
       </trans-unit>
       <trans-unit id="Gebruikersvraag">
         <source>User query</source>
         <target state="translated">Pregunta di usuário</target>
       </trans-unit>
+      <trans-unit id="Gebruikersvraag.description">
+        <source>Person raising a hand, for user questions and asking for help.</source>
+        <target state="needs-review-translation">Persona ku ta hisa man, pa preguntanan di usuario i pidi yudansa.</target>
+      </trans-unit>
       <trans-unit id="Gegevenswoordenboek">
         <source>Data dictionary</source>
         <target state="translated">Dikshonario di dato</target>
+      </trans-unit>
+      <trans-unit id="Gegevenswoordenboek.description">
+        <source>Book with a label, for data dictionaries and definitions.</source>
+        <target state="needs-review-translation">Buki ku un etiket, pa diskionario di dato i definishonnan.</target>
       </trans-unit>
       <trans-unit id="Geld">
         <source>Money</source>
         <target state="translated">Sèn</target>
       </trans-unit>
+      <trans-unit id="Geld.description">
+        <source>Banknote with coins, for money and payments.</source>
+        <target state="needs-review-translation">Biyete ku moneda, pa sèn i pago.</target>
+      </trans-unit>
       <trans-unit id="Geluid">
         <source>Sound</source>
         <target state="translated">Sonido</target>
+      </trans-unit>
+      <trans-unit id="Geluid.description">
+        <source>Speaker with sound waves, for sound, noise and audio.</source>
+        <target state="needs-review-translation">Boks di zonido ku ola di zonido, pa zonido, boroto i audio.</target>
       </trans-unit>
       <trans-unit id="Gemeenteraad">
         <source>City council</source>
         <target state="translated">Konsenshi di ciudad</target>
       </trans-unit>
+      <trans-unit id="Gemeenteraad.description">
+        <source>Council member flanked by two others, for the municipal council.</source>
+        <target state="needs-review-translation">Miembro di konseho ku dos otro persona banda di dje, pa e konseho munisipal (gemeenteraad).</target>
+      </trans-unit>
       <trans-unit id="Gemeenteraadsvergadering">
         <source>City council meeting</source>
         <target state="translated">Reunion di konsenshi di ciudad</target>
+      </trans-unit>
+      <trans-unit id="Gemeenteraadsvergadering.description">
+        <source>People seated around a table, for council meetings.</source>
+        <target state="needs-review-translation">Hende sintá rònt di un mesa, pa reunionnan di konseho.</target>
       </trans-unit>
       <trans-unit id="GemivaLocatie">
         <source>Gemiva location</source>
         <target state="translated">Lokashon Gemiva</target>
       </trans-unit>
+      <trans-unit id="GemivaLocatie.description">
+        <source>Building with a flag, for Gemiva locations (care organisation for people with disabilities).</source>
+        <target state="needs-review-translation">Edifisio ku un bandera, pa lokashonnan di Gemiva (organisashon di kuido pa hende ku un limitashon).</target>
+      </trans-unit>
       <trans-unit id="Gezicht">
         <source>Face</source>
         <target state="translated">Kara</target>
+      </trans-unit>
+      <trans-unit id="Gezicht.description">
+        <source>Smiling face, for people, personal matters and friendliness.</source>
+        <target state="needs-review-translation">Kara ku ta hari, pa hende, asuntunan personal i amabilidat.</target>
       </trans-unit>
       <trans-unit id="Gezondheid">
         <source>Health</source>
         <target state="needs-review-translation">Salú</target>
       </trans-unit>
+      <trans-unit id="Gezondheid.description">
+        <source>Heart with a heartbeat line, for health and healthcare.</source>
+        <target state="needs-review-translation">Kurason ku un liña di bati di kurason, pa salú i kuido di salú.</target>
+      </trans-unit>
       <trans-unit id="Gladheid">
         <source>Icing</source>
         <target state="translated">Resbaladera</target>
+      </trans-unit>
+      <trans-unit id="Gladheid.description">
+        <source>Snowflake on a road, for icy roads and gritting.</source>
+        <target state="needs-review-translation">Floka di sneu riba kaminda, pa kaminda resbaloso pa motibu di yelo i tira salu riba kaminda.</target>
       </trans-unit>
       <trans-unit id="Grafiek">
         <source>Chart</source>
         <target state="translated">Gráfiko</target>
       </trans-unit>
+      <trans-unit id="Grafiek.description">
+        <source>Bar chart with an upward arrow, for statistics, figures and growth.</source>
+        <target state="needs-review-translation">Gráfiko di bara ku un flecha pa ariba, pa estadístika, sifra i kresementu.</target>
+      </trans-unit>
       <trans-unit id="Grofvuil">
         <source>Bulk waste</source>
         <target state="translated">Basura en masa</target>
+      </trans-unit>
+      <trans-unit id="Grofvuil.description">
+        <source>Sofa and lamp, for bulky waste and its collection.</source>
+        <target state="needs-review-translation">Sofa i lampi, pa sushi grandi (grofvuil) i su kolekshon.</target>
       </trans-unit>
       <trans-unit id="Herdenking">
         <source>Commemoration</source>
         <target state="translated">Recordatorio</target>
       </trans-unit>
+      <trans-unit id="Herdenking.description">
+        <source>Monument with a flag, for remembrance and commemorations.</source>
+        <target state="needs-review-translation">Monumento ku un bandera, pa rekuerdo i konmemorashon.</target>
+      </trans-unit>
       <trans-unit id="Hond">
         <source>Dog</source>
         <target state="translated">Perro</target>
+      </trans-unit>
+      <trans-unit id="Hond.description">
+        <source>Dog, for dogs, dog walking areas and pets.</source>
+        <target state="needs-review-translation">Kachó, pa kachó, área pa kana ku kachó i bestia di kas.</target>
       </trans-unit>
       <trans-unit id="Hondenbelasting">
         <source>Dog tax</source>
         <target state="translated">Impuesto de perro</target>
       </trans-unit>
+      <trans-unit id="Hondenbelasting.description">
+        <source>Dog with a euro sign, for dog tax.</source>
+        <target state="needs-review-translation">Kachó ku un señal di euro, pa belasting di kachó.</target>
+      </trans-unit>
       <trans-unit id="Hoogbouw">
         <source>High-rise building</source>
         <target state="translated">Edificio alto</target>
+      </trans-unit>
+      <trans-unit id="Hoogbouw.description">
+        <source>Tall buildings with houses, for high-rise buildings and apartments.</source>
+        <target state="needs-review-translation">Edifisio haltu ku kas, pa edifisio haltu i apartamento.</target>
       </trans-unit>
       <trans-unit id="HoogWater">
         <source>High water</source>
         <target state="translated">Agua alta</target>
       </trans-unit>
+      <trans-unit id="HoogWater.description">
+        <source>Water gauge with waves, for high water and flooding.</source>
+        <target state="needs-review-translation">Medidó di awa ku ola, pa awa haltu i inundashon.</target>
+      </trans-unit>
       <trans-unit id="Horeca">
         <source>Hospitality</source>
         <target state="translated">Hospitalidad</target>
+      </trans-unit>
+      <trans-unit id="Horeca.description">
+        <source>Knife and fork, for restaurants, cafés and hospitality.</source>
+        <target state="needs-review-translation">Kuchú i fòrki, pa restorant, kafe i horeca.</target>
       </trans-unit>
       <trans-unit id="Horecavergunningen">
         <source>Hospitality permits</source>
         <target state="translated">Permisos de hospitalidad</target>
       </trans-unit>
+      <trans-unit id="Horecavergunningen.description">
+        <source>Document with checkmark and wine glass, for hospitality and alcohol licences.</source>
+        <target state="needs-review-translation">Dokumento ku marka di chèk i glas di biña, pa pèrmit di horeca i di alkohòl.</target>
+      </trans-unit>
       <trans-unit id="Huis">
         <source>House</source>
         <target state="translated">Casa</target>
+      </trans-unit>
+      <trans-unit id="Huis.description">
+        <source>House, for housing and homes.</source>
+        <target state="needs-review-translation">Kas, pa bibienda i kas.</target>
       </trans-unit>
       <trans-unit id="HuiselijkGeweld">
         <source>Domestic violence</source>
         <target state="translated">Violencia doméstica</target>
       </trans-unit>
+      <trans-unit id="HuiselijkGeweld.description">
+        <source>House with lightning bolts, for domestic violence.</source>
+        <target state="needs-review-translation">Kas ku rayo, pa violensia den kas.</target>
+      </trans-unit>
       <trans-unit id="HuisEnOmgeving">
         <source>House and surroundings</source>
         <target state="translated">Casa y entorno</target>
+      </trans-unit>
+      <trans-unit id="HuisEnOmgeving.description">
+        <source>House with a location pin along a road, for home and surroundings.</source>
+        <target state="needs-review-translation">Kas ku un pin di lokashon banda di un kaminda, pa kas i bisindario.</target>
       </trans-unit>
       <trans-unit id="HulpHuishouden">
         <source>Household help</source>
         <target state="translated">Ayuda familiar</target>
       </trans-unit>
+      <trans-unit id="HulpHuishouden.description">
+        <source>Vacuum cleaner, for household help and home care.</source>
+        <target state="needs-review-translation">Stofzuiger, pa yudansa den kas i kuido na kas.</target>
+      </trans-unit>
       <trans-unit id="HulpmiddelenVinden">
         <source>Finding aids</source>
         <target state="translated">Bista di yudansa</target>
+      </trans-unit>
+      <trans-unit id="HulpmiddelenVinden.description">
+        <source>Hand holding two people, for finding aids and support.</source>
+        <target state="needs-review-translation">Man ku ta tene dos persona, pa buska medionan di yudansa i sosten.</target>
       </trans-unit>
       <trans-unit id="Idkaart">
         <source>ID card</source>
         <target state="translated">Karta di identidat</target>
       </trans-unit>
+      <trans-unit id="Idkaart.description">
+        <source>Identity card with photo, for ID cards.</source>
+        <target state="needs-review-translation">Karchi di identidat ku potrèt, pa karchi di identidat (ID).</target>
+      </trans-unit>
       <trans-unit id="InEnOmUwHuis">
         <source>In and around your house</source>
         <target state="translated">Den i rond di bo kas</target>
+      </trans-unit>
+      <trans-unit id="InEnOmUwHuis.description">
+        <source>House with tree and garden, for in and around your home.</source>
+        <target state="needs-review-translation">Kas ku palu i kurá, pa den i rònt di bo kas.</target>
       </trans-unit>
       <trans-unit id="Informatie">
         <source>Information</source>
         <target state="translated">Informashon</target>
       </trans-unit>
+      <trans-unit id="Informatie.description">
+        <source>Letter i in a circle, for information.</source>
+        <target state="needs-review-translation">Letra i den un sírkulo, pa informashon.</target>
+      </trans-unit>
       <trans-unit id="InformatieEnBetalen">
         <source>Information and payments</source>
         <target state="translated">Informashon i pagamentu</target>
+      </trans-unit>
+      <trans-unit id="InformatieEnBetalen.description">
+        <source>Tax letter with an info sign, for information about and paying of taxes and bills.</source>
+        <target state="needs-review-translation">Karta di belasting ku un señal di informashon, pa informashon tokante i pago di belasting i faktura.</target>
       </trans-unit>
       <trans-unit id="Inkomen">
         <source>Income</source>
         <target state="translated">Ingrès</target>
       </trans-unit>
+      <trans-unit id="Inkomen.description">
+        <source>Wallet with euro sign and person, for income.</source>
+        <target state="needs-review-translation">Kartera ku señal di euro i un persona, pa entrada.</target>
+      </trans-unit>
       <trans-unit id="Inloggen">
         <source>Log in</source>
         <target state="translated">Log in</target>
+      </trans-unit>
+      <trans-unit id="Inloggen.description">
+        <source>Folder with a person, for logging in to a personal environment.</source>
+        <target state="needs-review-translation">Map ku un persona, pa drenta (log in) den un ambiente personal.</target>
       </trans-unit>
       <trans-unit id="Inspraak">
         <source>Participation</source>
         <target state="translated">Partisipashon</target>
       </trans-unit>
+      <trans-unit id="Inspraak.description">
+        <source>Person raising a hand with a pencil, for public participation and giving your opinion.</source>
+        <target state="needs-review-translation">Persona ku ta hisa man ku un lapis, pa partisipashon públiko i duna bo opinion.</target>
+      </trans-unit>
       <trans-unit id="Intimidatie">
         <source>Intimidation</source>
         <target state="needs-review-translation">Intimidashon</target>
+      </trans-unit>
+      <trans-unit id="Intimidatie.description">
+        <source>Person being shouted at, for intimidation and harassment.</source>
+        <target state="needs-review-translation">Persona ku otro hende ta grita riba dje, pa intimidashon i hostigamentu.</target>
       </trans-unit>
       <trans-unit id="Isolatie">
         <source>Insulation</source>
         <target state="translated">Isolashon</target>
       </trans-unit>
+      <trans-unit id="Isolatie.description">
+        <source>House with a thermometer, for home insulation and energy saving.</source>
+        <target state="needs-review-translation">Kas ku un termometro, pa isolashon di kas i spar energia.</target>
+      </trans-unit>
       <trans-unit id="Jeugd">
         <source>Youth</source>
         <target state="translated">Hubentut</target>
+      </trans-unit>
+      <trans-unit id="Jeugd.description">
+        <source>Young people playing football and skateboarding, for youth and youth activities.</source>
+        <target state="needs-review-translation">Hóben ta hunga futbòl i skateboard, pa hubentut i aktividatnan pa hubentut.</target>
       </trans-unit>
       <trans-unit id="Kennis">
         <source>Knowledge</source>
         <target state="translated">Konesementu</target>
       </trans-unit>
+      <trans-unit id="Kennis.description">
+        <source>Owl next to a book, for knowledge and learning.</source>
+        <target state="needs-review-translation">Palabrua banda di un buki, pa konosementu i siña.</target>
+      </trans-unit>
       <trans-unit id="Kerstbomen">
         <source>Christmas Trees</source>
         <target state="translated">Palunan di Pasco</target>
+      </trans-unit>
+      <trans-unit id="Kerstbomen.description">
+        <source>Two pine trees, for Christmas trees and their collection.</source>
+        <target state="needs-review-translation">Dos palu di pino, pa palu di Pasku i su kolekshon.</target>
       </trans-unit>
       <trans-unit id="KindEnFamilie">
         <source>Child and Family</source>
         <target state="translated">Yu i famia</target>
       </trans-unit>
+      <trans-unit id="KindEnFamilie.description">
+        <source>Two adults with a child, for children and family.</source>
+        <target state="needs-review-translation">Dos adulto ku un yu, pa yu i famia.</target>
+      </trans-unit>
       <trans-unit id="Klacht">
         <source>Complaint</source>
         <target state="translated">Keha</target>
+      </trans-unit>
+      <trans-unit id="Klacht.description">
+        <source>Sad face, for complaints and dissatisfaction.</source>
+        <target state="needs-review-translation">Kara tristu, pa keho i deskontento.</target>
       </trans-unit>
       <trans-unit id="Koningsdag">
         <source>King's Day</source>
         <target state="translated">Dia di Rei</target>
       </trans-unit>
+      <trans-unit id="Koningsdag.description">
+        <source>Crown, for King's Day and the royal family.</source>
+        <target state="needs-review-translation">Korona, pa Dia di Rei (Koningsdag) i e famia real.</target>
+      </trans-unit>
       <trans-unit id="KopenEnHuren">
         <source>Buying and Renting</source>
         <target state="translated">Kompra i hür</target>
+      </trans-unit>
+      <trans-unit id="KopenEnHuren.description">
+        <source>Key with a house, for buying and renting a home.</source>
+        <target state="needs-review-translation">Yabi ku un kas, pa kumpra i hür un kas.</target>
       </trans-unit>
       <trans-unit id="KopenEnVerkopen">
         <source>Buying and Selling</source>
         <target state="translated">Kompra i bende</target>
       </trans-unit>
+      <trans-unit id="KopenEnVerkopen.description">
+        <source>Market stall with awning, for buying, selling and trading.</source>
+        <target state="needs-review-translation">Stand di marshe ku un lona, pa kumpra, bende i hasi negoshi.</target>
+      </trans-unit>
       <trans-unit id="LaadStation">
         <source>Charging Station</source>
         <target state="translated">Stashon di karga</target>
+      </trans-unit>
+      <trans-unit id="LaadStation.description">
+        <source>Plug and socket, for charging stations.</source>
+        <target state="needs-review-translation">Stèker i kontakto, pa stashon di karga.</target>
       </trans-unit>
       <trans-unit id="Leerlingenvervoer">
         <source>Pupil Transport</source>
         <target state="translated">Transporte di studiante</target>
       </trans-unit>
+      <trans-unit id="Leerlingenvervoer.description">
+        <source>Child next to a bus, for pupil transport to school.</source>
+        <target state="needs-review-translation">Yu banda di un bùs, pa transporte di alumno pa skol.</target>
+      </trans-unit>
       <trans-unit id="LetOp">
         <source>Attention</source>
         <target state="translated">Atenshon</target>
+      </trans-unit>
+      <trans-unit id="LetOp.description">
+        <source>Exclamation mark in a circle, for notices and things to watch out for.</source>
+        <target state="needs-review-translation">Señal di eksklamashon den un sírkulo, pa aviso i kosnan pa tene kuenta kuné.</target>
       </trans-unit>
       <trans-unit id="Levensloop">
         <source>Life course</source>
         <target state="needs-review-translation">Kurso di bida</target>
       </trans-unit>
+      <trans-unit id="Levensloop.description">
+        <source>Heart, for life events and life stages.</source>
+        <target state="needs-review-translation">Kurason, pa momentunan importante i etapanan di bida.</target>
+      </trans-unit>
       <trans-unit id="Liefdadigheid">
         <source>Charity</source>
         <target state="translated">Karisidat</target>
+      </trans-unit>
+      <trans-unit id="Liefdadigheid.description">
+        <source>Person holding a heart, for charity and donations.</source>
+        <target state="needs-review-translation">Persona ku ta tene un kurason, pa karidat i donashon.</target>
       </trans-unit>
       <trans-unit id="Locatie">
         <source>Location</source>
         <target state="translated">Lokashon</target>
       </trans-unit>
+      <trans-unit id="Locatie.description">
+        <source>Location pin on a map, for location and address.</source>
+        <target state="needs-review-translation">Pin di lokashon riba un mapa, pa lokashon i adrès.</target>
+      </trans-unit>
       <trans-unit id="Manege">
         <source>Horse Riding School</source>
         <target state="translated">Skol di kabai</target>
+      </trans-unit>
+      <trans-unit id="Manege.description">
+        <source>Horse's head, for riding schools and horses.</source>
+        <target state="needs-review-translation">Kabes di kabai, pa skol di kabai (manege) i kabai.</target>
       </trans-unit>
       <trans-unit id="Marktgelden">
         <source>Market Fees</source>
         <target state="translated">Tarifa di mercado</target>
       </trans-unit>
+      <trans-unit id="Marktgelden.description">
+        <source>Market stall with euro sign, for market fees.</source>
+        <target state="needs-review-translation">Stand di marshe ku señal di euro, pa kontribushon di marshe.</target>
+      </trans-unit>
       <trans-unit id="Meeuwenoverlast">
         <source>Seagull nuisance</source>
         <target state="translated">Molestia di galina di laman</target>
+      </trans-unit>
+      <trans-unit id="Meeuwenoverlast.description">
+        <source>Seagull with exclamation mark, for seagull nuisance.</source>
+        <target state="needs-review-translation">Gaviota ku un señal di eksklamashon, pa molestia di gaviota.</target>
       </trans-unit>
       <trans-unit id="Melding">
         <source>Report</source>
         <target state="translated">Rapòrt</target>
       </trans-unit>
+      <trans-unit id="Melding.description">
+        <source>Person with an exclamation mark in a speech bubble, for reports and notifications.</source>
+        <target state="needs-review-translation">Persona ku un señal di eksklamashon den un balòn di papia, pa rapòrt i notifikashon.</target>
+      </trans-unit>
       <trans-unit id="MeldingOmgevallenBoom">
         <source>Report fallen tree</source>
         <target state="translated">Rapòrt di palu kai</target>
+      </trans-unit>
+      <trans-unit id="MeldingOmgevallenBoom.description">
+        <source>Fallen tree with exclamation mark, for reporting a fallen tree.</source>
+        <target state="needs-review-translation">Palu kaí ku un señal di eksklamashon, pa reportá un palu ku a kai.</target>
       </trans-unit>
       <trans-unit id="MeldingOpenbareRuimte">
         <source>Public space report</source>
         <target state="translated">Rapòrt di espasio públiko</target>
       </trans-unit>
+      <trans-unit id="MeldingOpenbareRuimte.description">
+        <source>Exclamation mark in a speech bubble with location pin, for reporting issues in public space.</source>
+        <target state="needs-review-translation">Señal di eksklamashon den un balòn di papia ku pin di lokashon, pa reportá problema den espasio públiko.</target>
+      </trans-unit>
       <trans-unit id="MeldingStraatverlichting">
         <source>Street lighting report</source>
         <target state="translated">Rapòrt di lus di kaya</target>
+      </trans-unit>
+      <trans-unit id="MeldingStraatverlichting.description">
+        <source>Street lamp with exclamation mark, for reporting broken street lighting.</source>
+        <target state="needs-review-translation">Lampi di kaya ku un señal di eksklamashon, pa reportá lus di kaya ku no ta traha.</target>
       </trans-unit>
       <trans-unit id="Milieuzone">
         <source>Low emission zone</source>
         <target state="translated">Zona di emishon baha</target>
       </trans-unit>
+      <trans-unit id="Milieuzone.description">
+        <source>Truck with a stop sign, for low emission zones.</source>
+        <target state="needs-review-translation">Trùk ku un señal di stòp, pa zona di emishon abou (milieuzone).</target>
+      </trans-unit>
       <trans-unit id="Mobiliteit">
         <source>Mobility</source>
         <target state="translated">Mobilidat</target>
+      </trans-unit>
+      <trans-unit id="Mobiliteit.description">
+        <source>Bicycle and car, for mobility and transport.</source>
+        <target state="needs-review-translation">Baiskel i outo, pa mobilidat i transporte.</target>
       </trans-unit>
       <trans-unit id="MonitorAgrofood">
         <source>Agriculture food monitor</source>
         <target state="translated">Monitor di agrikultura i kuminda</target>
       </trans-unit>
+      <trans-unit id="MonitorAgrofood.description">
+        <source>Chart with apple and gear, for agrifood monitoring and data.</source>
+        <target state="needs-review-translation">Gráfiko ku apel i rueda di djente, pa monitoreo i dato di agrikultura i kuminda.</target>
+      </trans-unit>
       <trans-unit id="MonitorDuurzaamheid">
         <source>Sustainability monitor</source>
         <target state="translated">Monitor di sostenibilidat</target>
+      </trans-unit>
+      <trans-unit id="MonitorDuurzaamheid.description">
+        <source>Chart with hand and globe, for sustainability monitoring and data.</source>
+        <target state="needs-review-translation">Gráfiko ku man i mundu, pa monitoreo i dato di sostenibilidat.</target>
       </trans-unit>
       <trans-unit id="MonitorSociaal">
         <source>Social monitor</source>
         <target state="translated">Monitor sosial</target>
       </trans-unit>
+      <trans-unit id="MonitorSociaal.description">
+        <source>Chart with two people, for social monitoring and data.</source>
+        <target state="needs-review-translation">Gráfiko ku dos persona, pa monitoreo i dato sosial.</target>
+      </trans-unit>
       <trans-unit id="MonitorVirus">
         <source>Virus monitor</source>
         <target state="translated">Monitor di birus</target>
+      </trans-unit>
+      <trans-unit id="MonitorVirus.description">
+        <source>Chart with a virus, for virus monitoring and infection figures.</source>
+        <target state="needs-review-translation">Gráfiko ku un virus, pa monitoreo di virus i sifra di infekshon.</target>
       </trans-unit>
       <trans-unit id="MonitorWoningmarkt">
         <source>Housing market monitor</source>
         <target state="translated">Monitor di mercado di kas</target>
       </trans-unit>
+      <trans-unit id="MonitorWoningmarkt.description">
+        <source>Chart with key and house, for housing market monitoring.</source>
+        <target state="needs-review-translation">Gráfiko ku yabi i kas, pa monitoreo di merkado di kas.</target>
+      </trans-unit>
       <trans-unit id="Monument">
         <source>Monument</source>
         <target state="translated">Monumento</target>
+      </trans-unit>
+      <trans-unit id="Monument.description">
+        <source>Shield-shaped plaque, for listed monuments.</source>
+        <target state="needs-review-translation">Plachi den forma di eskudo, pa monumento protehá.</target>
       </trans-unit>
       <trans-unit id="MonumentWoning">
         <source>Monument housing</source>
         <target state="translated">Monumento de vivienda</target>
       </trans-unit>
+      <trans-unit id="MonumentWoning.description">
+        <source>Historic building with a monument shield, for listed houses.</source>
+        <target state="needs-review-translation">Edifisio históriko ku un eskudo di monumento, pa kas ku ta monumento protehá.</target>
+      </trans-unit>
       <trans-unit id="Museum">
         <source>Museum</source>
         <target state="translated">Museo</target>
+      </trans-unit>
+      <trans-unit id="Museum.description">
+        <source>Location pin with a museum building, for museums.</source>
+        <target state="needs-review-translation">Pin di lokashon ku un edifisio di museo, pa museo.</target>
       </trans-unit>
       <trans-unit id="NatuurLandschap">
         <source>Nature landscape</source>
         <target state="translated">Paisaje natural</target>
       </trans-unit>
+      <trans-unit id="NatuurLandschap.description">
+        <source>Flower and pine tree on a hill, for nature and landscape.</source>
+        <target state="needs-review-translation">Flor i palu di pino riba un seru, pa naturalesa i paisahe.</target>
+      </trans-unit>
       <trans-unit id="Nieuwsbrief">
         <source>Newsletter</source>
         <target state="translated">Boletín informativo</target>
+      </trans-unit>
+      <trans-unit id="Nieuwsbrief.description">
+        <source>Open envelope with a letter, for newsletters.</source>
+        <target state="needs-review-translation">Envelòp habrí ku un karta, pa boletin di notisia.</target>
       </trans-unit>
       <trans-unit id="NieuwsbriefDigitaal">
         <source>Digital newsletter</source>
         <target state="needs-review-translation">Boletin digital</target>
       </trans-unit>
+      <trans-unit id="NieuwsbriefDigitaal.description">
+        <source>Envelope with an at sign, for digital newsletters and email updates.</source>
+        <target state="needs-review-translation">Envelòp ku un señal di arroba (@), pa boletin di notisia digital i notisia pa e-mail.</target>
+      </trans-unit>
       <trans-unit id="Omgeving">
         <source>Environment</source>
         <target state="translated">Entorno</target>
+      </trans-unit>
+      <trans-unit id="Omgeving.description">
+        <source>Person standing in a circle, for the environment and surroundings.</source>
+        <target state="needs-review-translation">Persona pará den un sírkulo, pa medio ambiente i bisindario.</target>
       </trans-unit>
       <trans-unit id="Omgevingsvergunning">
         <source>Environmental permit</source>
         <target state="translated">Permiso ambiental</target>
       </trans-unit>
+      <trans-unit id="Omgevingsvergunning.description">
+        <source>Document with checkmark and location pin, for environmental and planning permits.</source>
+        <target state="needs-review-translation">Dokumento ku marka di chèk i pin di lokashon, pa pèrmit di medio ambiente i konstrukshon (omgevingsvergunning).</target>
+      </trans-unit>
       <trans-unit id="Omgevingsvisie">
         <source>Environmental vision</source>
         <target state="translated">Visión ambiental</target>
+      </trans-unit>
+      <trans-unit id="Omgevingsvisie.description">
+        <source>House in a circle, for the environmental vision and spatial planning.</source>
+        <target state="needs-review-translation">Kas den un sírkulo, pa e vishon di medio ambiente (omgevingsvisie) i planifikashon di espasio.</target>
       </trans-unit>
       <trans-unit id="OmgevingsvisieDocument">
         <source>Environmental vision document</source>
         <target state="translated">Documento de visión ambiental</target>
       </trans-unit>
+      <trans-unit id="OmgevingsvisieDocument.description">
+        <source>Document with location pin and house, for the environmental vision document.</source>
+        <target state="needs-review-translation">Dokumento ku pin di lokashon i kas, pa e dokumento di vishon di medio ambiente (omgevingsvisie).</target>
+      </trans-unit>
       <trans-unit id="Onderhoud">
         <source>Maintenance</source>
         <target state="translated">Mantenimiento</target>
+      </trans-unit>
+      <trans-unit id="Onderhoud.description">
+        <source>Traffic cone with exclamation mark, for maintenance and roadworks.</source>
+        <target state="needs-review-translation">Kono di tráfiko ku un señal di eksklamashon, pa mantenshon i trabou na kaminda.</target>
       </trans-unit>
       <trans-unit id="Ondernemen">
         <source>Entrepreneurship</source>
         <target state="translated">Emprendimiento</target>
       </trans-unit>
+      <trans-unit id="Ondernemen.description">
+        <source>Handshake, for entrepreneurship and doing business.</source>
+        <target state="needs-review-translation">Duna man, pa empresario i hasi negoshi.</target>
+      </trans-unit>
       <trans-unit id="Onderscheidingen">
         <source>Awards</source>
         <target state="translated">Premionan</target>
+      </trans-unit>
+      <trans-unit id="Onderscheidingen.description">
+        <source>Medal with a cross, for awards and royal honours.</source>
+        <target state="needs-review-translation">Medaya ku un krus, pa premio i distinshon real.</target>
       </trans-unit>
       <trans-unit id="Onderwijs">
         <source>Education</source>
         <target state="translated">Enseñansa</target>
       </trans-unit>
+      <trans-unit id="Onderwijs.description">
+        <source>Teacher at a blackboard with pupils, for education.</source>
+        <target state="needs-review-translation">Maestro na bòrchi ku alumnonan, pa enseñansa.</target>
+      </trans-unit>
       <trans-unit id="OnderwijsBasis">
         <source>Primary Education</source>
         <target state="translated">Enseñansa primario</target>
+      </trans-unit>
+      <trans-unit id="OnderwijsBasis.description">
+        <source>Blackboard with abc and a pencil, for primary education.</source>
+        <target state="needs-review-translation">Bòrchi ku abc i un lapis, pa enseñansa básiko.</target>
       </trans-unit>
       <trans-unit id="OnderwijsHoger">
         <source>Higher Education</source>
         <target state="translated">Enseñansa superior</target>
       </trans-unit>
+      <trans-unit id="OnderwijsHoger.description">
+        <source>Graduation cap with a pencil, for higher education.</source>
+        <target state="needs-review-translation">Bonchi di graduashon ku un lapis, pa enseñansa superior.</target>
+      </trans-unit>
       <trans-unit id="OnderwijsVoortgezet">
         <source>Secondary Education</source>
         <target state="translated">Enseñansa sekundario</target>
+      </trans-unit>
+      <trans-unit id="OnderwijsVoortgezet.description">
+        <source>Book with a pencil, for secondary education.</source>
+        <target state="needs-review-translation">Buki ku un lapis, pa enseñansa sekundario.</target>
       </trans-unit>
       <trans-unit id="OntheffingMilieuzone">
         <source>Exemption from low emission zone</source>
         <target state="translated">Eksenshon di zona di emishon baha</target>
       </trans-unit>
+      <trans-unit id="OntheffingMilieuzone.description">
+        <source>Truck with a checkmark, for low emission zone exemptions.</source>
+        <target state="needs-review-translation">Trùk ku un marka di chèk, pa dispensa pa e zona di emishon abou (milieuzone).</target>
+      </trans-unit>
       <trans-unit id="Openingstijden">
         <source>Opening hours</source>
         <target state="translated">Orario di habri</target>
+      </trans-unit>
+      <trans-unit id="Openingstijden.description">
+        <source>Clock, for opening hours.</source>
+        <target state="needs-review-translation">Oloshi, pa orario di habri.</target>
       </trans-unit>
       <trans-unit id="OpeningstijdenWinkels">
         <source>Shop opening hours</source>
         <target state="translated">Orario di habri di tienda</target>
       </trans-unit>
+      <trans-unit id="OpeningstijdenWinkels.description">
+        <source>Shopping bag with a clock, for shop opening hours.</source>
+        <target state="needs-review-translation">Saku di kompra ku un oloshi, pa orario di habri di tienda.</target>
+      </trans-unit>
       <trans-unit id="OverDeGemeente">
         <source>About the municipality</source>
         <target state="translated">Tokante e municipio</target>
+      </trans-unit>
+      <trans-unit id="OverDeGemeente.description">
+        <source>Office building, for information about the municipality.</source>
+        <target state="needs-review-translation">Edifisio di ofisina, pa informashon tokante e munisipio.</target>
       </trans-unit>
       <trans-unit id="OverDeStad">
         <source>About the city</source>
         <target state="translated">Tokante e ciudad</target>
       </trans-unit>
+      <trans-unit id="OverDeStad.description">
+        <source>Buildings with a house, for information about the city.</source>
+        <target state="needs-review-translation">Edifisio ku un kas, pa informashon tokante e siudat.</target>
+      </trans-unit>
       <trans-unit id="Overlijden">
         <source>Death</source>
         <target state="translated">Morte</target>
+      </trans-unit>
+      <trans-unit id="Overlijden.description">
+        <source>Gravestone with a flower, for death and registering a death.</source>
+        <target state="needs-review-translation">Piedra di graf ku un flor, pa fayesimentu i registrá un fayesimentu.</target>
       </trans-unit>
       <trans-unit id="Parkeerkosten">
         <source>Parking fees</source>
         <target state="translated">Tarifa de estacionamiento</target>
       </trans-unit>
+      <trans-unit id="Parkeerkosten.description">
+        <source>Parking sign with euro sign, for parking fees.</source>
+        <target state="needs-review-translation">Señal di parkeo ku señal di euro, pa kosto di parkeo.</target>
+      </trans-unit>
       <trans-unit id="Parkeerplattegrond">
         <source>Parking map</source>
         <target state="translated">Mapa de estacionamiento</target>
+      </trans-unit>
+      <trans-unit id="Parkeerplattegrond.description">
+        <source>Map with a parking pin, for parking maps and car parks.</source>
+        <target state="needs-review-translation">Mapa ku un pin di parkeo, pa mapa di parkeo i garashi di parkeo.</target>
       </trans-unit>
       <trans-unit id="Parkeervergunning">
         <source>Parking permit</source>
         <target state="translated">Permiso de estacionamiento</target>
       </trans-unit>
+      <trans-unit id="Parkeervergunning.description">
+        <source>Card with P symbol, for parking permits.</source>
+        <target state="needs-review-translation">Karchi ku símbolo P, pa pèrmit di parkeo.</target>
+      </trans-unit>
       <trans-unit id="ParkeervoorzieningGehandicapten">
         <source>Parking for disabled</source>
         <target state="translated">Estacionamiento para discapacitados</target>
+      </trans-unit>
+      <trans-unit id="ParkeervoorzieningGehandicapten.description">
+        <source>Parking sign with wheelchair symbol, for disabled parking.</source>
+        <target state="needs-review-translation">Señal di parkeo ku símbolo di stul di rueda, pa parkeo pa hende ku un limitashon.</target>
       </trans-unit>
       <trans-unit id="Parkeren">
         <source>Parking</source>
         <target state="translated">Estacionamiento</target>
       </trans-unit>
+      <trans-unit id="Parkeren.description">
+        <source>Parking sign, for parking.</source>
+        <target state="needs-review-translation">Señal di parkeo, pa parkeo.</target>
+      </trans-unit>
       <trans-unit id="ParkerenBedrijven">
         <source>Company parking</source>
         <target state="translated">Estacionamiento de empresa</target>
+      </trans-unit>
+      <trans-unit id="ParkerenBedrijven.description">
+        <source>Parking sign with briefcase, for business parking.</source>
+        <target state="needs-review-translation">Señal di parkeo ku un tas di trabou, pa parkeo pa kompania.</target>
       </trans-unit>
       <trans-unit id="Participatie">
         <source>Participation</source>
         <target state="translated">Partisipashon</target>
       </trans-unit>
+      <trans-unit id="Participatie.description">
+        <source>People at a table with a speech bubble, for participation and involvement.</source>
+        <target state="needs-review-translation">Hende na mesa ku un balòn di papia, pa partisipashon i enbolbimentu.</target>
+      </trans-unit>
       <trans-unit id="ParticipatieCampagne">
         <source>Participation campaign</source>
         <target state="translated">Campaña de partisipashon</target>
+      </trans-unit>
+      <trans-unit id="ParticipatieCampagne.description">
+        <source>Megaphone, for participation campaigns.</source>
+        <target state="needs-review-translation">Megafòn, pa kampaña di partisipashon.</target>
       </trans-unit>
       <trans-unit id="ParticipatieChecklist">
         <source>Participation checklist</source>
         <target state="translated">Lista de verificación de partisipashon</target>
       </trans-unit>
+      <trans-unit id="ParticipatieChecklist.description">
+        <source>Checklist with a pencil, for participation checklists.</source>
+        <target state="needs-review-translation">Lista di chèk ku un lapis, pa lista di chèk di partisipashon.</target>
+      </trans-unit>
       <trans-unit id="ParticipatieLike">
         <source>Participation like</source>
         <target state="translated">Partisipashon como</target>
+      </trans-unit>
+      <trans-unit id="ParticipatieLike.description">
+        <source>Thumbs up, for likes and approval in participation.</source>
+        <target state="needs-review-translation">Dede grandi pa ariba, pa like i aprobashon den partisipashon.</target>
       </trans-unit>
       <trans-unit id="ParticipatiePitch">
         <source>Participation pitch</source>
         <target state="translated">Pitch de partisipashon</target>
       </trans-unit>
+      <trans-unit id="ParticipatiePitch.description">
+        <source>Person in front of a video screen, for pitches and presentations in participation.</source>
+        <target state="needs-review-translation">Persona dilanti di un pantaya di video, pa pitch i presentashon den partisipashon.</target>
+      </trans-unit>
       <trans-unit id="ParticipatiePlan">
         <source>Participation plan</source>
         <target state="translated">Plan di partisipashon</target>
+      </trans-unit>
+      <trans-unit id="ParticipatiePlan.description">
+        <source>Light bulb, for ideas and participation plans.</source>
+        <target state="needs-review-translation">Lampi, pa idea i plan di partisipashon.</target>
       </trans-unit>
       <trans-unit id="ParticipatieUitvoering">
         <source>Implementation Participation</source>
         <target state="translated">Ejekushon di partisipashon</target>
       </trans-unit>
+      <trans-unit id="ParticipatieUitvoering.description">
+        <source>Rocket, for implementing participation plans.</source>
+        <target state="needs-review-translation">Rakèt, pa ehekutá plannan di partisipashon.</target>
+      </trans-unit>
       <trans-unit id="Paspoort">
         <source>Passport</source>
         <target state="translated">Pasaport</target>
+      </trans-unit>
+      <trans-unit id="Paspoort.description">
+        <source>Passport with a globe, for passports.</source>
+        <target state="needs-review-translation">Pasport ku un mundu, pa pasport.</target>
       </trans-unit>
       <trans-unit id="PaspoortIdkaartGecombineerd">
         <source>Passport and ID card combined</source>
         <target state="translated">Pasaport i karta di identidat kombina</target>
       </trans-unit>
+      <trans-unit id="PaspoortIdkaartGecombineerd.description">
+        <source>Passport with an ID card, for applying for passport and ID card together.</source>
+        <target state="needs-review-translation">Pasport ku un karchi di identidat, pa aplika pa pasport i karchi di identidat huntu.</target>
+      </trans-unit>
       <trans-unit id="PaspoortIdkaartGecombineerdInternationaal">
         <source>Passport and ID card combined international</source>
         <target state="translated">Pasaport i karta di identidat kombina internashonal</target>
+      </trans-unit>
+      <trans-unit id="PaspoortIdkaartGecombineerdInternationaal.description">
+        <source>Passport with an ID card, international version, for passport and ID card together.</source>
+        <target state="needs-review-translation">Pasport ku un karchi di identidat, version internashonal, pa pasport i karchi di identidat huntu.</target>
       </trans-unit>
       <trans-unit id="PaspoortInternationaal">
         <source>International passport</source>
         <target state="translated">Pasaport internashonal</target>
       </trans-unit>
+      <trans-unit id="PaspoortInternationaal.description">
+        <source>Passport with a globe, international version, for passports.</source>
+        <target state="needs-review-translation">Pasport ku un mundu, version internashonal, pa pasport.</target>
+      </trans-unit>
       <trans-unit id="Plattegrond">
         <source>Ground plan</source>
         <target state="needs-review-translation">Mapa</target>
+      </trans-unit>
+      <trans-unit id="Plattegrond.description">
+        <source>Folded map with a location pin, for maps and floor plans.</source>
+        <target state="needs-review-translation">Mapa dobla ku un pin di lokashon, pa mapa i plano di edifisio.</target>
       </trans-unit>
       <trans-unit id="Polarisatie">
         <source>Polarization</source>
         <target state="needs-review-translation">Polarisashon</target>
       </trans-unit>
+      <trans-unit id="Polarisatie.description">
+        <source>Two people with a broken speech bubble, for polarisation and social tension.</source>
+        <target state="needs-review-translation">Dos persona ku un balòn di papia kibrá, pa polarisashon i tenshon sosial.</target>
+      </trans-unit>
       <trans-unit id="Politiek">
         <source>Politics</source>
         <target state="translated">Polítika</target>
+      </trans-unit>
+      <trans-unit id="Politiek.description">
+        <source>Classical government building, for politics and governance.</source>
+        <target state="needs-review-translation">Edifisio klásiko di gobièrnu, pa polítika i gobernashon.</target>
       </trans-unit>
       <trans-unit id="Portemonnee">
         <source>Wallet</source>
         <target state="needs-review-translation">Kartera</target>
       </trans-unit>
+      <trans-unit id="Portemonnee.description">
+        <source>Coin purse with euro sign, for wallet, money and spending.</source>
+        <target state="needs-review-translation">Bòrsa ku señal di euro, pa kartera, sèn i gasta.</target>
+      </trans-unit>
       <trans-unit id="Presentatie">
         <source>Presentation</source>
         <target state="translated">Presentashon</target>
+      </trans-unit>
+      <trans-unit id="Presentatie.description">
+        <source>Person at a lectern, for presentations and speeches.</source>
+        <target state="needs-review-translation">Persona na un pupitre, pa presentashon i diskurso.</target>
       </trans-unit>
       <trans-unit id="Prijskaartje">
         <source>Price Tag</source>
         <target state="translated">Etykèt di precio</target>
       </trans-unit>
+      <trans-unit id="Prijskaartje.description">
+        <source>Price tag with euro sign, for prices and tariffs.</source>
+        <target state="needs-review-translation">Etiket di preis ku señal di euro, pa preis i tarifa.</target>
+      </trans-unit>
       <trans-unit id="RaadEnCollege">
         <source>Council and board</source>
         <target state="translated">Konsenshi i direktiva</target>
+      </trans-unit>
+      <trans-unit id="RaadEnCollege.description">
+        <source>Person with chain of office between two others, for the council and the mayor and aldermen.</source>
+        <target state="needs-review-translation">Persona ku kadena di ofisio entre dos otro persona, pa e konseho i e burgemeester i wethoudernan.</target>
       </trans-unit>
       <trans-unit id="Reclame">
         <source>Advertisement</source>
         <target state="translated">Anunsio</target>
       </trans-unit>
+      <trans-unit id="Reclame.description">
+        <source>Sandwich board sign, for advertising.</source>
+        <target state="needs-review-translation">Bòrchi di reklame riba kaya, pa reklame.</target>
+      </trans-unit>
       <trans-unit id="Reclamebelasting">
         <source>Advertising Tax</source>
         <target state="translated">Impuesto de anuncio</target>
+      </trans-unit>
+      <trans-unit id="Reclamebelasting.description">
+        <source>Sandwich board sign with euro sign, for advertising tax.</source>
+        <target state="needs-review-translation">Bòrchi di reklame riba kaya ku señal di euro, pa belasting di reklame.</target>
       </trans-unit>
       <trans-unit id="Recreatie">
         <source>Recreation</source>
         <target state="translated">Recreashon</target>
       </trans-unit>
+      <trans-unit id="Recreatie.description">
+        <source>Tree with a picnic table, for recreation and leisure.</source>
+        <target state="needs-review-translation">Palu ku un mesa di piknik, pa rekreashon i tempu liber.</target>
+      </trans-unit>
       <trans-unit id="Recycle">
         <source>Recycle</source>
         <target state="needs-review-translation">Resiklahe</target>
+      </trans-unit>
+      <trans-unit id="Recycle.description">
+        <source>Three arrows in a triangle, for recycling.</source>
+        <target state="needs-review-translation">Tres flecha den un triangel, pa resiklahe.</target>
       </trans-unit>
       <trans-unit id="RegelingLaagInkomen">
         <source>Low Income Scheme</source>
         <target state="translated">Esquema de bajo ingreso</target>
       </trans-unit>
+      <trans-unit id="RegelingLaagInkomen.description">
+        <source>Hand holding a family with euro sign, for low-income schemes.</source>
+        <target state="needs-review-translation">Man ku ta tene un famia ku señal di euro, pa areglonan pa hende ku entrada abou.</target>
+      </trans-unit>
       <trans-unit id="Rekenhulp">
         <source>Calculation aid</source>
         <target state="needs-review-translation">Yudansa pa kalkulá</target>
+      </trans-unit>
+      <trans-unit id="Rekenhulp.description">
+        <source>Document with euro sign and calculator, for calculation tools to check entitlements.</source>
+        <target state="needs-review-translation">Dokumento ku señal di euro i kalkuladora, pa yudansa pa kalkulá i kontrolá bo derechonan.</target>
       </trans-unit>
       <trans-unit id="Rijbewijs">
         <source>Driver's License</source>
         <target state="translated">Licencia de conducir</target>
       </trans-unit>
+      <trans-unit id="Rijbewijs.description">
+        <source>Card with a car, for driving licences.</source>
+        <target state="needs-review-translation">Karchi ku un outo, pa lisensia di manehá (rijbewijs).</target>
+      </trans-unit>
       <trans-unit id="Riool">
         <source>Sewer</source>
         <target state="translated">Alcantarilla</target>
+      </trans-unit>
+      <trans-unit id="Riool.description">
+        <source>House connected to a sewer pipe, for the sewer system.</source>
+        <target state="needs-review-translation">Kas konektá na un tubu di riolo, pa e sistema di riolo.</target>
       </trans-unit>
       <trans-unit id="Rioolheffing">
         <source>Sewerage Levy</source>
         <target state="translated">Impuesto de alcantarilla</target>
       </trans-unit>
+      <trans-unit id="Rioolheffing.description">
+        <source>Toilet and drain with euro sign, for sewerage charges.</source>
+        <target state="needs-review-translation">Toilèt i desagüe ku señal di euro, pa kontribushon di riolo (rioolheffing).</target>
+      </trans-unit>
       <trans-unit id="Rioolwerkzaamheden">
         <source>Sewerage Works</source>
         <target state="translated">Trabajos de alcantarilla</target>
+      </trans-unit>
+      <trans-unit id="Rioolwerkzaamheden.description">
+        <source>House with sewer pipe and exclamation mark, for sewerage works.</source>
+        <target state="needs-review-translation">Kas ku tubu di riolo i señal di eksklamashon, pa trabou na riolo.</target>
       </trans-unit>
       <trans-unit id="RoerendeZaakbelasting">
         <source>Movable Property Tax</source>
         <target state="translated">Impuesto de propiedad móvil</target>
       </trans-unit>
+      <trans-unit id="RoerendeZaakbelasting.description">
+        <source>Car and caravan with euro sign, for movable property tax.</source>
+        <target state="needs-review-translation">Outo i karavan ku señal di euro, pa belasting riba propiedat movibel (roerende zaakbelasting).</target>
+      </trans-unit>
       <trans-unit id="Rolstoel">
         <source>Wheelchair</source>
         <target state="translated">Silla de ruedas</target>
+      </trans-unit>
+      <trans-unit id="Rolstoel.description">
+        <source>Wheelchair user, for wheelchairs and accessibility.</source>
+        <target state="needs-review-translation">Persona den stul di rueda, pa stul di rueda i aksesibilidat.</target>
       </trans-unit>
       <trans-unit id="Schoolkostenregeling">
         <source>School Fees Scheme</source>
         <target state="translated">Esquema de costos escolares</target>
       </trans-unit>
+      <trans-unit id="Schoolkostenregeling.description">
+        <source>Clipboard with pencil and euro sign, for school cost schemes.</source>
+        <target state="needs-review-translation">Klipbòrt ku lapis i señal di euro, pa areglonan pa gastu di skol.</target>
+      </trans-unit>
       <trans-unit id="Schuldhulpverlening">
         <source>Debt assistance</source>
         <target state="needs-review-translation">Yudansa ku debe</target>
+      </trans-unit>
+      <trans-unit id="Schuldhulpverlening.description">
+        <source>Handshake with euro sign, for debt counselling and help with debts.</source>
+        <target state="needs-review-translation">Duna man ku señal di euro, pa konseho i yudansa ku debe.</target>
       </trans-unit>
       <trans-unit id="Sinterklaas">
         <source>Saint Nicholas</source>
         <target state="translated">San Nicolás</target>
       </trans-unit>
+      <trans-unit id="Sinterklaas.description">
+        <source>Mitre and crosier, for Sinterklaas (St Nicholas) celebrations.</source>
+        <target state="needs-review-translation">Mitra i baston di obispu, pa fiesta di Sinterklaas (San Nicolas).</target>
+      </trans-unit>
       <trans-unit id="SociaalZorgWelzijn">
         <source>Social Care and Welfare</source>
         <target state="translated">Cuidado social y bienestar</target>
+      </trans-unit>
+      <trans-unit id="SociaalZorgWelzijn.description">
+        <source>Two people, one holding a heart, for social care and welfare.</source>
+        <target state="needs-review-translation">Dos persona, un di nan ta tene un kurason, pa kuido sosial i bienestar.</target>
       </trans-unit>
       <trans-unit id="Speeltuin">
         <source>Playground</source>
         <target state="translated">Juego</target>
       </trans-unit>
+      <trans-unit id="Speeltuin.description">
+        <source>Child at a slide, for playgrounds.</source>
+        <target state="needs-review-translation">Yu na un resbaladera, pa parke di hunga.</target>
+      </trans-unit>
       <trans-unit id="Sport">
         <source>Sports</source>
         <target state="translated">Deportes</target>
+      </trans-unit>
+      <trans-unit id="Sport.description">
+        <source>Person kicking a ball, for sports.</source>
+        <target state="needs-review-translation">Persona ta shot un bala, pa deporte.</target>
       </trans-unit>
       <trans-unit id="SportCultureleActiviteit">
         <source>Sports cultural activity</source>
         <target state="translated">Actividad cultural deportiva</target>
       </trans-unit>
+      <trans-unit id="SportCultureleActiviteit.description">
+        <source>Footballer and person with a guitar, for sports and cultural activities.</source>
+        <target state="needs-review-translation">Hungadó di futbòl i persona ku un guitara, pa aktividatnan di deporte i kultura.</target>
+      </trans-unit>
       <trans-unit id="SportkledingMuziekinstrumenten">
         <source>Sportswear musical instruments</source>
         <target state="translated">Ropa deportiva y instrumentos musicales</target>
+      </trans-unit>
+      <trans-unit id="SportkledingMuziekinstrumenten.description">
+        <source>Sports shirt and guitar, for sportswear and musical instruments.</source>
+        <target state="needs-review-translation">Kamisa di deporte i guitara, pa paña di deporte i instrumento di músika.</target>
       </trans-unit>
       <trans-unit id="StationSneltrein">
         <source>Station express train</source>
         <target state="translated">Estación tren expreso</target>
       </trans-unit>
+      <trans-unit id="StationSneltrein.description">
+        <source>Person next to an intercity train, for stations and express trains.</source>
+        <target state="needs-review-translation">Persona banda di un trein intercity, pa stashon i trein rápido.</target>
+      </trans-unit>
       <trans-unit id="StationStoptrein">
         <source>Station local train</source>
         <target state="translated">Estación tren local</target>
+      </trans-unit>
+      <trans-unit id="StationStoptrein.description">
+        <source>Person next to a local train, for stations and stopping trains.</source>
+        <target state="needs-review-translation">Persona banda di un trein lokal, pa stashon i trein ku ta para na tur stashon.</target>
       </trans-unit>
       <trans-unit id="Stookverbod">
         <source>Burning prohibition</source>
         <target state="translated">Prohibición de quemar</target>
       </trans-unit>
+      <trans-unit id="Stookverbod.description">
+        <source>Flame with a cross, for burning bans.</source>
+        <target state="needs-review-translation">Flama ku un krus, pa prohibishon di sende kandela.</target>
+      </trans-unit>
       <trans-unit id="Strand">
         <source>Beach</source>
         <target state="translated">Playa</target>
+      </trans-unit>
+      <trans-unit id="Strand.description">
+        <source>Beach umbrella by the sea with the sun, for beaches.</source>
+        <target state="needs-review-translation">Parasòl na laman ku solo, pa playa.</target>
       </trans-unit>
       <trans-unit id="Subsidie">
         <source>Subsidy</source>
         <target state="translated">Subsidio</target>
       </trans-unit>
+      <trans-unit id="Subsidie.description">
+        <source>Person with euro sign between two others, for subsidies and grants.</source>
+        <target state="needs-review-translation">Persona ku señal di euro entre dos otro persona, pa subsidio i kontribushon.</target>
+      </trans-unit>
       <trans-unit id="TemperatuurMelding">
         <source>Temperature alert</source>
         <target state="translated">Alerta de temperatura</target>
+      </trans-unit>
+      <trans-unit id="TemperatuurMelding.description">
+        <source>Thermometer with exclamation mark, for heat or cold warnings.</source>
+        <target state="needs-review-translation">Termometro ku un señal di eksklamashon, pa atvertensia di kalor òf friu.</target>
       </trans-unit>
       <trans-unit id="Thuiswerken">
         <source>Remote work</source>
         <target state="translated">Trabajo remoto</target>
       </trans-unit>
+      <trans-unit id="Thuiswerken.description">
+        <source>Laptop with a house, for working from home.</source>
+        <target state="needs-review-translation">Laptòp ku un kas, pa traha for di kas.</target>
+      </trans-unit>
       <trans-unit id="Toegankelijkheid">
         <source>Accessibility</source>
         <target state="translated">Accesibilidad</target>
+      </trans-unit>
+      <trans-unit id="Toegankelijkheid.description">
+        <source>Person with arms spread in a circle, for accessibility.</source>
+        <target state="needs-review-translation">Persona ku brasa habrí den un sírkulo, pa aksesibilidat.</target>
       </trans-unit>
       <trans-unit id="Toeslag">
         <source>Surcharge</source>
         <target state="translated">Supleménto</target>
       </trans-unit>
+      <trans-unit id="Toeslag.description">
+        <source>Person with euro sign in a speech bubble, for allowances and benefits.</source>
+        <target state="needs-review-translation">Persona ku señal di euro den un balòn di papia, pa toeslag i benefisio.</target>
+      </trans-unit>
       <trans-unit id="TrouwenEnGeregistreerdPartnerschap">
         <source>Marriage and registered partnership</source>
         <target state="translated">Casal i pareha registrá</target>
+      </trans-unit>
+      <trans-unit id="TrouwenEnGeregistreerdPartnerschap.description">
+        <source>Two wedding rings, for marriage and registered partnership.</source>
+        <target state="needs-review-translation">Dos renchi di kasamentu, pa kasamentu i partnerschap registrá.</target>
       </trans-unit>
       <trans-unit id="Tuinbouw">
         <source>Horticulture</source>
         <target state="translated">Hortikultura</target>
       </trans-unit>
+      <trans-unit id="Tuinbouw.description">
+        <source>Greenhouse, for horticulture.</source>
+        <target state="needs-review-translation">Kas di glas, pa hortikultura.</target>
+      </trans-unit>
       <trans-unit id="Uitbuiting">
         <source>Exploitation</source>
         <target state="needs-review-translation">Eksplotashon</target>
+      </trans-unit>
+      <trans-unit id="Uitbuiting.description">
+        <source>Hooded person with arms crossed, for exploitation and human trafficking.</source>
+        <target state="needs-review-translation">Persona ku kapushon i brasa krusá, pa eksplotashon i trafiko di hende.</target>
       </trans-unit>
       <trans-unit id="Uittreksel">
         <source>Extract</source>
         <target state="translated">Ekstrakto</target>
       </trans-unit>
+      <trans-unit id="Uittreksel.description">
+        <source>Document with a seal, for extracts and official records.</source>
+        <target state="needs-review-translation">Dokumento ku un sèl, pa ekstrakto i registro ofisial.</target>
+      </trans-unit>
       <trans-unit id="UwGemeente">
         <source>Your municipality</source>
         <target state="translated">Bo municipio</target>
+      </trans-unit>
+      <trans-unit id="UwGemeente.description">
+        <source>Welcome sign with town buildings, for your municipality.</source>
+        <target state="needs-review-translation">Bòrchi di bon biní ku edifisionan di pueblo, pa bo munisipio.</target>
       </trans-unit>
       <trans-unit id="UwWijk">
         <source>Your district</source>
         <target state="translated">Bo bario</target>
       </trans-unit>
+      <trans-unit id="UwWijk.description">
+        <source>Person in front of houses and a church, for your neighbourhood.</source>
+        <target state="needs-review-translation">Persona dilanti di kas i un kerki, pa bo bario.</target>
+      </trans-unit>
       <trans-unit id="Vacatures">
         <source>Vacancies</source>
         <target state="translated">Plazanan bashi</target>
+      </trans-unit>
+      <trans-unit id="Vacatures.description">
+        <source>Briefcase, for job vacancies.</source>
+        <target state="needs-review-translation">Tas di trabou, pa vakatura.</target>
       </trans-unit>
       <trans-unit id="Vaccinatie">
         <source>Vaccination</source>
         <target state="translated">Baksinashon</target>
       </trans-unit>
+      <trans-unit id="Vaccinatie.description">
+        <source>Syringe, for vaccination.</source>
+        <target state="needs-review-translation">Heringa, pa vakunashon.</target>
+      </trans-unit>
       <trans-unit id="Veerboot">
         <source>Ferry</source>
         <target state="translated">Fèrbòt</target>
+      </trans-unit>
+      <trans-unit id="Veerboot.description">
+        <source>Ferry on the water, for ferries.</source>
+        <target state="needs-review-translation">Ferry riba awa, pa ferry.</target>
       </trans-unit>
       <trans-unit id="VeiligeWijk">
         <source>Safe district</source>
         <target state="translated">Bario seguro</target>
       </trans-unit>
+      <trans-unit id="VeiligeWijk.description">
+        <source>Houses with a shield and checkmark, for safe neighbourhoods.</source>
+        <target state="needs-review-translation">Kas ku un eskudo i marka di chèk, pa bario sigur.</target>
+      </trans-unit>
       <trans-unit id="Vergaderen">
         <source>Meetings</source>
         <target state="translated">Reunionan</target>
+      </trans-unit>
+      <trans-unit id="Vergaderen.description">
+        <source>Four people facing each other, for meetings.</source>
+        <target state="needs-review-translation">Kuater persona ku ta mira otro, pa reunion.</target>
       </trans-unit>
       <trans-unit id="VergaderenDigitaal">
         <source>Digital meetings</source>
         <target state="translated">Reunionan digital</target>
       </trans-unit>
+      <trans-unit id="VergaderenDigitaal.description">
+        <source>Screen with two people, for online meetings.</source>
+        <target state="needs-review-translation">Pantaya ku dos persona, pa reunion online.</target>
+      </trans-unit>
       <trans-unit id="VergoedingEnergiekosten">
         <source>Energy cost compensation</source>
         <target state="translated">Kompensashon di gastu di energia</target>
+      </trans-unit>
+      <trans-unit id="VergoedingEnergiekosten.description">
+        <source>Hand with person and lightning bolt, for energy cost allowances.</source>
+        <target state="needs-review-translation">Man ku persona i un rayo, pa kontribushon pa gastu di energia.</target>
       </trans-unit>
       <trans-unit id="VergunningAlgemeen">
         <source>General permit</source>
         <target state="translated">Permiso general</target>
       </trans-unit>
+      <trans-unit id="VergunningAlgemeen.description">
+        <source>Document with a checkmark, for permits in general.</source>
+        <target state="needs-review-translation">Dokumento ku un marka di chèk, pa pèrmit en general.</target>
+      </trans-unit>
       <trans-unit id="Verhuizen">
         <source>Moving</source>
         <target state="translated">Mudansa</target>
+      </trans-unit>
+      <trans-unit id="Verhuizen.description">
+        <source>Moving van with boxes, for moving house and change of address.</source>
+        <target state="needs-review-translation">Trùk di mudansa ku kaha, pa mudansa i kambio di adrès.</target>
       </trans-unit>
       <trans-unit id="Verkeerslicht">
         <source>Traffic light</source>
         <target state="translated">Semáforo</target>
       </trans-unit>
+      <trans-unit id="Verkeerslicht.description">
+        <source>Traffic light, for traffic and traffic lights.</source>
+        <target state="needs-review-translation">Lus di tráfiko, pa tráfiko i lus di tráfiko.</target>
+      </trans-unit>
       <trans-unit id="Verkiezingen">
         <source>Elections</source>
         <target state="translated">Eleksionan</target>
+      </trans-unit>
+      <trans-unit id="Verkiezingen.description">
+        <source>Ballot paper being filled in with a pencil, for elections and voting.</source>
+        <target state="needs-review-translation">Karchi di voto ku ta wòrdu yená ku un lapis, pa elekshon i vota.</target>
       </trans-unit>
       <trans-unit id="Verslaving">
         <source>Addiction</source>
         <target state="translated">Adikshon</target>
       </trans-unit>
+      <trans-unit id="Verslaving.description">
+        <source>Bottle and pills, for addiction.</source>
+        <target state="needs-review-translation">Bòter i pildora, pa adikshon.</target>
+      </trans-unit>
       <trans-unit id="Vervoersvoorziening">
         <source>Transport facility</source>
         <target state="translated">Instalashon di transporte</target>
+      </trans-unit>
+      <trans-unit id="Vervoersvoorziening.description">
+        <source>Wheelchair user and car, for transport services for people with disabilities.</source>
+        <target state="needs-review-translation">Persona den stul di rueda i outo, pa servisio di transporte pa hende ku un limitashon.</target>
       </trans-unit>
       <trans-unit id="Virus">
         <source>Virus</source>
         <target state="translated">Birus</target>
       </trans-unit>
+      <trans-unit id="Virus.description">
+        <source>Virus particle with exclamation mark, for viruses and infectious diseases.</source>
+        <target state="needs-review-translation">Partikula di virus ku un señal di eksklamashon, pa virus i malesa kontagioso.</target>
+      </trans-unit>
       <trans-unit id="Vlag">
         <source>Flag</source>
         <target state="translated">Bandera</target>
+      </trans-unit>
+      <trans-unit id="Vlag.description">
+        <source>Flag, for flags and flag days.</source>
+        <target state="needs-review-translation">Bandera, pa bandera i dianan di bandera.</target>
       </trans-unit>
       <trans-unit id="VluchtelingenOpvang">
         <source>Refugee shelter</source>
         <target state="translated">Refugio pa refugiado</target>
       </trans-unit>
+      <trans-unit id="VluchtelingenOpvang.description">
+        <source>People under a roof with luggage, for refugee reception.</source>
+        <target state="needs-review-translation">Hende bou di un dak ku maleta, pa akohida di refugiado.</target>
+      </trans-unit>
       <trans-unit id="Voeding">
         <source>Nutrition</source>
         <target state="translated">Nutrisión</target>
+      </trans-unit>
+      <trans-unit id="Voeding.description">
+        <source>Broccoli, apple and egg, for nutrition and healthy eating.</source>
+        <target state="needs-review-translation">Brókoli, apel i webu, pa nutrishon i kome salú.</target>
       </trans-unit>
       <trans-unit id="Vragen">
         <source>Questions</source>
         <target state="needs-review-translation">Preguntanan</target>
       </trans-unit>
+      <trans-unit id="Vragen.description">
+        <source>Speech bubbles with a question mark, for questions and FAQs.</source>
+        <target state="needs-review-translation">Balòn di papia ku un señal di pregunta, pa pregunta i pregunta frekuente.</target>
+      </trans-unit>
       <trans-unit id="Vrijwilligerswerk">
         <source>Volunteering</source>
         <target state="translated">Traba voluntario</target>
+      </trans-unit>
+      <trans-unit id="Vrijwilligerswerk.description">
+        <source>Raised hand with a heart, for volunteering.</source>
+        <target state="needs-review-translation">Man na laria ku un kurason, pa trabou voluntario.</target>
       </trans-unit>
       <trans-unit id="Vuurwerk">
         <source>Fireworks</source>
         <target state="translated">Fuegos artificiales</target>
       </trans-unit>
+      <trans-unit id="Vuurwerk.description">
+        <source>Rocket with sparks, for fireworks.</source>
+        <target state="needs-review-translation">Rakèt ku chispa, pa fuegu artifisial.</target>
+      </trans-unit>
       <trans-unit id="Wandelen">
         <source>Walking</source>
         <target state="translated">Pasear</target>
+      </trans-unit>
+      <trans-unit id="Wandelen.description">
+        <source>Person walking with a stick, for walking and hiking.</source>
+        <target state="needs-review-translation">Persona ta kana ku un baston, pa kana i wandel den naturalesa.</target>
       </trans-unit>
       <trans-unit id="Weerbaarheid">
         <source>Resilience</source>
         <target state="needs-review-translation">Resiliensia</target>
       </trans-unit>
+      <trans-unit id="Weerbaarheid.description">
+        <source>Raised hand with a shield, for resilience.</source>
+        <target state="needs-review-translation">Man na laria ku un eskudo, pa resiliensia.</target>
+      </trans-unit>
       <trans-unit id="WeerbaarheidDigitaal">
         <source>Digital resilience</source>
         <target state="needs-review-translation">Resiliensia digital</target>
+      </trans-unit>
+      <trans-unit id="WeerbaarheidDigitaal.description">
+        <source>Computer and phone with a shield, for digital resilience and online safety.</source>
+        <target state="needs-review-translation">Kompiuter i telefòn ku un eskudo, pa resiliensia digital i siguridat online.</target>
       </trans-unit>
       <trans-unit id="Welzijnswerk">
         <source>Welfare work</source>
         <target state="translated">Traba de bienestar</target>
       </trans-unit>
+      <trans-unit id="Welzijnswerk.description">
+        <source>House with a heart, for welfare work.</source>
+        <target state="needs-review-translation">Kas ku un kurason, pa trabou di bienestar.</target>
+      </trans-unit>
       <trans-unit id="Werkzaamheden">
         <source>Work activities</source>
         <target state="translated">Actividades de trabajo</target>
+      </trans-unit>
+      <trans-unit id="Werkzaamheden.description">
+        <source>Warning sign with a worker, for roadworks and construction work.</source>
+        <target state="needs-review-translation">Señal di atvertensia ku un trahadó, pa trabou na kaminda i trabou di konstrukshon.</target>
       </trans-unit>
       <trans-unit id="WieIsWie">
         <source>Who is who</source>
         <target state="translated">Kèn ta kèn</target>
       </trans-unit>
+      <trans-unit id="WieIsWie.description">
+        <source>Magnifying glass with a person, for who's who and finding contacts.</source>
+        <target state="needs-review-translation">Lupa ku un persona, pa ken ta ken i buska persona di kontakto.</target>
+      </trans-unit>
       <trans-unit id="Wijkteam">
         <source>Neighborhood team</source>
         <target state="translated">Equipo de vecindad</target>
+      </trans-unit>
+      <trans-unit id="Wijkteam.description">
+        <source>Two people, one with arms crossed, for neighbourhood teams.</source>
+        <target state="needs-review-translation">Dos persona, un ku brasa krusá, pa tim di bario.</target>
       </trans-unit>
       <trans-unit id="Windenergie">
         <source>Wind energy</source>
         <target state="translated">Energia eólica</target>
       </trans-unit>
+      <trans-unit id="Windenergie.description">
+        <source>Wind turbine, for wind energy.</source>
+        <target state="needs-review-translation">Molina di bientu, pa energia di bientu.</target>
+      </trans-unit>
       <trans-unit id="Winkelen">
         <source>Shopping</source>
         <target state="translated">Comprar</target>
+      </trans-unit>
+      <trans-unit id="Winkelen.description">
+        <source>Shopping bag with euro sign, for shopping.</source>
+        <target state="needs-review-translation">Saku di kompra ku señal di euro, pa bai kumpra.</target>
       </trans-unit>
       <trans-unit id="Winkelwagen">
         <source>Shopping cart</source>
         <target state="translated">Carrito de compras</target>
       </trans-unit>
+      <trans-unit id="Winkelwagen.description">
+        <source>Shopping cart, for shopping carts and online ordering.</source>
+        <target state="needs-review-translation">Kareta di kompra, pa kareta di kompra i pidi online.</target>
+      </trans-unit>
       <trans-unit id="Wmo">
         <source>Social Support Act</source>
         <target state="translated">Lei di Sosten Komunitario</target>
+      </trans-unit>
+      <trans-unit id="Wmo.description">
+        <source>Hand holding a house, for support under the Social Support Act (Wmo).</source>
+        <target state="needs-review-translation">Man ku ta tene un kas, pa sosten segun e Lei di Sosten Sosial (Wmo).</target>
       </trans-unit>
       <trans-unit id="Wolf">
         <source>Wolf</source>
         <target state="translated">Lobo</target>
       </trans-unit>
+      <trans-unit id="Wolf.description">
+        <source>Wolf with exclamation mark, for wolf sightings and warnings.</source>
+        <target state="needs-review-translation">Lobo ku un señal di eksklamashon, pa ora hende mira un lobo i atvertensia.</target>
+      </trans-unit>
       <trans-unit id="WoningZoeken">
         <source>Searching for housing</source>
         <target state="translated">Buscar vivienda</target>
+      </trans-unit>
+      <trans-unit id="WoningZoeken.description">
+        <source>Magnifying glass over houses, for finding a home.</source>
+        <target state="needs-review-translation">Lupa riba kasnan, pa buska un kas.</target>
       </trans-unit>
       <trans-unit id="WozWaarde">
         <source>WOZ value</source>
         <target state="translated">Valor WOZ</target>
       </trans-unit>
+      <trans-unit id="WozWaarde.description">
+        <source>House with euro sign, for the WOZ value (property valuation).</source>
+        <target state="needs-review-translation">Kas ku señal di euro, pa e balor WOZ (balor di bo kas ku munisipio ta stipulá).</target>
+      </trans-unit>
       <trans-unit id="ZelfbeheerTegel">
         <source>Self-management tile</source>
         <target state="translated">Tejuelo de autogerenshon</target>
+      </trans-unit>
+      <trans-unit id="ZelfbeheerTegel.description">
+        <source>Flower with a trowel, for residents maintaining public green space themselves.</source>
+        <target state="needs-review-translation">Flor ku un pala chikitu, pa habitantenan ku ta kuida área bèrdè públiko nan mes.</target>
       </trans-unit>
       <trans-unit id="ZelfstandigWonen">
         <source>Living independently</source>
         <target state="translated">Vivir independientemente</target>
       </trans-unit>
+      <trans-unit id="ZelfstandigWonen.description">
+        <source>House with a wheelchair user, for living independently.</source>
+        <target state="needs-review-translation">Kas ku un persona den stul di rueda, pa biba independiente.</target>
+      </trans-unit>
       <trans-unit id="Zoeken">
         <source>Search</source>
         <target state="translated">Buscar</target>
+      </trans-unit>
+      <trans-unit id="Zoeken.description">
+        <source>Magnifying glass, for search.</source>
+        <target state="needs-review-translation">Lupa, pa buska.</target>
       </trans-unit>
       <trans-unit id="Zorgverzekering">
         <source>Health insurance</source>
         <target state="needs-review-translation">Seguro di salú</target>
       </trans-unit>
+      <trans-unit id="Zorgverzekering.description">
+        <source>Clipboard with a cross and a shield, for health insurance.</source>
+        <target state="needs-review-translation">Klipbòrt ku un krus i un eskudo, pa seguro di salú.</target>
+      </trans-unit>
       <trans-unit id="Zwemabonnement">
         <source>Swimming subscription</source>
         <target state="translated">Suscripción de natación</target>
       </trans-unit>
+      <trans-unit id="Zwemabonnement.description">
+        <source>Pass card and swimmer, for swimming subscriptions.</source>
+        <target state="needs-review-translation">Karchi di pas i un nadadó, pa abonamentu di landa.</target>
+      </trans-unit>
       <trans-unit id="Zwemmen">
         <source>Swimming</source>
         <target state="translated">Natación</target>
+      </trans-unit>
+      <trans-unit id="Zwemmen.description">
+        <source>Swimmer in the water, for swimming.</source>
+        <target state="needs-review-translation">Nadadó den awa, pa landa.</target>
       </trans-unit>
     </body>
   </file>
